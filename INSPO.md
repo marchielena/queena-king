@@ -17,3 +17,8 @@ Aggiungi i tuoi link in fondo all'elenco, con una riga che dice perché ti ha co
   Il ritratto cola in strisce verticali e pixel. Utile per l'effetto di una persona che perde i suoi contorni.
 - ![Strada con figure di particelle](inspo/strada-fantasmi.webp)
   Tre figure fatte di punti di luce in una strada vuota, con fumo verde intorno. Dà l'atmosfera del paese svuotato e abitato da presenze.
+- [Ryoji Ikeda alla Biennale di Venezia](https://web.sas.upenn.edu/venicebiennale/ryoji-ikeda/)
+- ![Griglia di visualizzazioni di dati](inspo/griglia-dati.png)
+  Sedici riquadri neri con dati trasformati in linee, nuvole di punti e strisce. Mostra come un dato invisibile può diventare un'immagine.
+- ![Silhouette davanti a una rete di luce](inspo/rete-luminosa.webp)
+  Una persona piccola e scura davanti a una rete enorme di fili luminosi, che ricorda un apparato di radici. Dà il senso di scala tra l'individuo e il sistema.
