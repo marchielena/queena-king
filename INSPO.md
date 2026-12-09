@@ -6,3 +6,11 @@ Aggiungi i tuoi link in fondo all'elenco, con una riga che dice perché ti ha co
 ## Link
 
 - [TikTok di @meatballsammichh](https://www.tiktok.com/@meatballsammichh/video/7709603148062543134)
+- ![Volto di voxel](inspo/volto-voxel.png)
+  Un volto fatto di cubetti che si sbriciola verso l'alto, come terra che si stacca. Mostra bene il momento in cui la persona inizia a sparire.
+- ![Volto con filamenti simili a radici](inspo/volto-radici.webp)
+  Il volto si scioglie in fili sottili che escono dal viso come radici. È il riferimento più vicino alla trasformazione in pianta.
+- ![Ritratto glitch in bianco e nero](inspo/volto-glitch.webp)
+  Il ritratto cola in strisce verticali e pixel. Utile per l'effetto di una persona che perde i suoi contorni.
+- ![Strada con figure di particelle](inspo/strada-fantasmi.webp)
+  Tre figure fatte di punti di luce in una strada vuota, con fumo verde intorno. Dà l'atmosfera del paese svuotato e abitato da presenze.
