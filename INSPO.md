@@ -17,3 +17,4 @@ Aggiungi i tuoi link in fondo all'elenco, con una riga che dice perché ti ha co
   Il ritratto cola in strisce verticali e pixel. Utile per l'effetto di una persona che perde i suoi contorni.
 - ![Strada con figure di particelle](inspo/strada-fantasmi.webp)
   Tre figure fatte di punti di luce in una strada vuota, con fumo verde intorno. Dà l'atmosfera del paese svuotato e abitato da presenze.
+- [Pinterest pin](https://it.pinterest.com/pin/932597035350274698/)
