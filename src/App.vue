@@ -1,7 +1,9 @@
 <script setup>
 import { onBeforeUnmount, reactive, ref } from 'vue'
 import { creaFaceLandmarker } from './lib/face'
-import { faceBox, faceColors, faceMeasures } from './lib/measures'
+import { faceColors, faceMeasures } from './lib/measures'
+import { azzeraBlob, trovaBlob } from './lib/blobs'
+import { disegnaHud, zonaPersona } from './lib/hud'
 
 const stato = ref('start') // start | caricamento | attesa | scansione | errore
 const errore = ref('')
@@ -31,6 +33,11 @@ let raf = 0
 let stream = null
 let ultimoTempo = -1
 let facciaPersa = 0
+let ultimaFaccia = null
+let inizioPresenza = 0
+let idPresenza = 0
+let blobs = []
+let zona = null
 const letture = document.createElement('canvas') // copia non specchiata, solo per leggere i colori
 const lettureCtx = letture.getContext('2d', { willReadFrequently: true })
 
@@ -88,42 +95,33 @@ function ciclo() {
     const p = r.faceLandmarks?.[0]
     if (p) {
       facciaPersa = 0
+      if (!ultimaFaccia) {
+        inizioPresenza = performance.now()
+        idPresenza = String(Math.floor(Math.random() * 9000) + 1000)
+        azzeraBlob()
+      }
       lettureCtx.drawImage(video, 0, 0, vw, vh)
       const m = faceMeasures(p, vw / vh)
       for (const k in m) misure[k] = liscia(misure[k], m[k])
       const col = faceColors(lettureCtx, vw, vh, p)
       for (const k in col) colori[k] = col[k].map((v, i) => Math.round(liscia(colori[k][i] || v, v, 0.2)))
-      ultimaFaccia = { p, box: faceBox(p) }
+      zona = zonaPersona(p, vw / vh)
+      blobs = trovaBlob(video, vw, vh, zona.reg)
+      ultimaFaccia = { p }
       stato.value = 'scansione'
     } else if (++facciaPersa > 20) {
       ultimaFaccia = null
+      blobs = []
       stato.value = 'attesa'
     }
   }
 
-  if (ultimaFaccia) disegnaFaccia(ctx, ultimaFaccia, sx, sy)
-}
-
-let ultimaFaccia = null
-
-function disegnaFaccia(ctx, { p, box }, sx, sy) {
-  const x0 = sx(box.x1), x1 = sx(box.x0) // specchio: i lati si scambiano
-  const y0 = sy(box.y0), y1 = sy(box.y1)
-  const l = Math.min(x1 - x0, y1 - y0) * 0.18
-  ctx.strokeStyle = 'rgba(215, 221, 228, 0.9)'
-  ctx.lineWidth = 1.5
-  // angoli del riquadro
-  for (const [cx, cy, dx, dy] of [[x0, y0, 1, 1], [x1, y0, -1, 1], [x0, y1, 1, -1], [x1, y1, -1, -1]]) {
-    ctx.beginPath()
-    ctx.moveTo(cx + dx * l, cy)
-    ctx.lineTo(cx, cy)
-    ctx.lineTo(cx, cy + dy * l)
-    ctx.stroke()
-  }
-  // punti sui tratti letti: occhi, naso, bocca, mascella
-  ctx.fillStyle = 'rgba(215, 221, 228, 0.95)'
-  for (const i of [33, 133, 362, 263, 159, 145, 386, 374, 129, 358, 6, 1, 61, 291, 13, 14, 172, 397, 234, 454, 10, 152]) {
-    ctx.fillRect(sx(p[i].x) - 2, sy(p[i].y) - 2, 4, 4)
+  if (ultimaFaccia && zona) {
+    const t = performance.now()
+    disegnaHud(ctx, W, H, { sx, sy }, {
+      p: ultimaFaccia.p, blobs, reg: zona.reg, busto: zona.busto, misure,
+      progresso: Math.min(1, (t - inizioPresenza) / 4000), idPresenza, t,
+    })
   }
 }
 
