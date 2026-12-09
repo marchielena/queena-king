@@ -1,11 +1,16 @@
 // Scomposizione: la sagoma della persona si trasforma in tanti granelli che si staccano e volano via.
 // I granelli hanno il colore vero del punto da cui nascono. Nessuna foto viene salvata.
 
-export const DURATA = 10 // secondi dopo i quali la scena è finita
+import { onda } from './fiore'
+
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v))
+const ease = (t) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2)
+// tempi della scena (secondi): i granelli si staccano, restano sospesi e poi corrono a formare il fiore
+const INIZIO_RACCOLTA = 3.8, SPAZIO_RACCOLTA = 5.5, VIAGGIO = 1.8
 
 const rand = (a, b) => a + Math.random() * (b - a)
 
-export function creaScomposizione({ sorgente, segmentatore, reg, map }) {
+export function creaScomposizione({ sorgente, segmentatore, reg, map, fiore = null, par = null }) {
   const vw = sorgente.videoWidth || sorgente.width
   const vh = sorgente.videoHeight || sorgente.height
   const { W, H, s, ox, oy } = map
@@ -74,6 +79,22 @@ export function creaScomposizione({ sorgente, segmentatore, reg, map }) {
     }
   }
 
+  // arrivo sul fiore: chi parte prima va verso i punti nati prima (lo stelo), chi parte dopo verso i filamenti
+  const partenza = new Float32Array(n)
+  const tx = new Float32Array(n), ty = new Float32Array(n)
+  const tr = new Uint8Array(n), tg = new Uint8Array(n), tb = new Uint8Array(n)
+  if (fiore && fiore.punti.length) {
+    const ordine = Array.from({ length: n }, (_, j) => j).sort(() => Math.random() - 0.5)
+    const m = fiore.punti.length
+    ordine.forEach((j, rango) => {
+      const q = fiore.punti[Math.min(m - 1, Math.floor((rango / n) * m))]
+      partenza[j] = INIZIO_RACCOLTA + (rango / n) * SPAZIO_RACCOLTA + rand(0, 0.4)
+      tx[j] = q.x; ty[j] = q.y
+      tr[j] = Math.min(255, q.c[0] + 30); tg[j] = Math.min(255, q.c[1] + 30); tb[j] = Math.min(255, q.c[2] + 30)
+    })
+  }
+  const durata = fiore ? INIZIO_RACCOLTA + SPAZIO_RACCOLTA + VIAGGIO + par.durataFiore : 10
+
   // livello trasparente su cui scrivo i granelli un pixel alla volta (molto più veloce che disegnarli uno a uno)
   const livello = document.createElement('canvas')
   livello.width = W
@@ -84,32 +105,44 @@ export function creaScomposizione({ sorgente, segmentatore, reg, map }) {
 
   return {
     n,
+    durata,
+    // quanto è cresciuto il fiore (0..1) al tempo t
+    crescita: (t) => clamp((t - INIZIO_RACCOLTA - 0.6) / (SPAZIO_RACCOLTA + VIAGGIO - 0.6), 0, 1),
     // t = secondi dall'inizio della scomposizione
     disegna(ctx, t) {
       buf.fill(0)
       for (let j = 0; j < n; j++) {
-        const lt = t - ritardo[j]
+        const lt = Math.min(t - ritardo[j], 2.2) // dopo un po' i granelli restano sospesi, non scappano via
         let x = X[j], y = Y[j], a = 1
+        let r = R[j], g = G[j], b = B[j], tam = sz
         if (lt <= 0) {
           // prima di staccarsi, un leggero tremolio
-          const tr = Math.min(1, t / 1.5) * 1.6
-          x += Math.sin(fase[j] + t * 17) * tr
-          y += Math.cos(fase[j] * 1.3 + t * 15) * tr
+          const tr0 = Math.min(1, t / 1.5) * 1.6
+          x += Math.sin(fase[j] + t * 17) * tr0
+          y += Math.cos(fase[j] * 1.3 + t * 15) * tr0
         } else {
           // vento verso l'alto e a destra, con vortici: filamenti simili a radici
           const f = forza[j]
           x += (lt * lt * 38 + Math.sin(Y[j] * 0.018 + lt * 2.2 + fase[j]) * 26 * lt) * f
           y += -lt * lt * 22 * f + Math.cos(X[j] * 0.016 + lt * 1.7 + fase[j]) * 18 * lt
-          a = Math.max(0, 1 - Math.max(0, lt - 1.2) / vita[j])
+          if (!fiore) a = Math.max(0, 1 - Math.max(0, t - ritardo[j] - 1.2) / vita[j])
+        }
+        if (fiore && t >= partenza[j]) {
+          const k = ease(clamp((t - partenza[j]) / VIAGGIO, 0, 1))
+          const txj = tx[j] + onda(tx[j], ty[j], t, fiore, par)
+          x += (txj - x) * k
+          y += (ty[j] - y) * k
+          r += (tr[j] - r) * k; g += (tg[j] - g) * k; b += (tb[j] - b) * k
+          if (k > 0.6) tam = Math.max(2, sz - 1)
         }
         if (a <= 0.01) continue
         const px = x | 0, py = y | 0
-        if (px < 0 || py < 0 || px + sz >= W || py + sz >= H) continue
+        if (px < 0 || py < 0 || px + tam >= W || py + tam >= H) continue
         const A = (a * 255) | 0
-        for (let dy = 0; dy < sz; dy++) {
+        for (let dy = 0; dy < tam; dy++) {
           let o = ((py + dy) * W + px) * 4
-          for (let dx = 0; dx < sz; dx++, o += 4) {
-            buf[o] = R[j]; buf[o + 1] = G[j]; buf[o + 2] = B[j]; buf[o + 3] = A
+          for (let dx = 0; dx < tam; dx++, o += 4) {
+            buf[o] = r; buf[o + 1] = g; buf[o + 2] = b; buf[o + 3] = A
           }
         }
       }
