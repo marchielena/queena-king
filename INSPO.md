@@ -18,3 +18,6 @@ Aggiungi i tuoi link in fondo all'elenco, con una riga che dice perché ti ha co
 - ![Strada con figure di particelle](inspo/strada-fantasmi.webp)
   Tre figure fatte di punti di luce in una strada vuota, con fumo verde intorno. Dà l'atmosfera del paese svuotato e abitato da presenze.
 - [Pinterest pin](https://it.pinterest.com/pin/932597035350274698/)
+- [Pinterest](https://it.pinterest.com/pin/1076430748451082741/)
+- [Pinterest](https://it.pinterest.com/pin/684054630938908288/)
+- [Pinterest](https://it.pinterest.com/pin/1076430748449226702/)
