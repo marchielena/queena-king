@@ -160,31 +160,18 @@ export function creaScomposizione({ sorgente, segmentatore, reg, map, fiore = nu
   }
 }
 
-// Il video si disfa a strisce orizzontali (glitch) e poi sparisce lasciando solo i granelli
+// Il video si spegne piano fino al nero e restano solo i granelli
 export function disegnaVideoGlitch(ctx, video, map, t) {
-  const { W, H, s, ox, oy } = map
+  const { W, s, ox, oy } = map
   const vw = video.videoWidth || video.width
   const vh = video.videoHeight || video.height
-  const alpha = t < 0.5 ? 1 : Math.max(0, 1 - (t - 0.5) / 1.7)
+  const alpha = Math.max(0, 1 - t / 1.8)
   if (alpha <= 0) return
   ctx.save()
   ctx.globalAlpha = alpha
   ctx.filter = 'grayscale(1) contrast(1.15) brightness(0.75)'
-  const strisce = 16
-  const forzaGlitch = t < 2.2 ? Math.min(1, t / 0.6) * 60 : 0
-  const seme = Math.floor(t * 11) // cambia ~11 volte al secondo
-  for (let b = 0; b < strisce; b++) {
-    const y0 = (b / strisce) * vh, h = vh / strisce
-    const casuale = Math.sin(seme * 12.9898 + b * 78.233) * 43758.5453
-    const spost = ((casuale - Math.floor(casuale)) - 0.5) * 2 * forzaGlitch
-    ctx.save()
-    ctx.beginPath()
-    ctx.rect(0, y0 * s + oy, W, h * s + 1)
-    ctx.clip()
-    ctx.translate(W + spost, 0)
-    ctx.scale(-1, 1)
-    ctx.drawImage(video, ox, oy, vw * s, vh * s)
-    ctx.restore()
-  }
+  ctx.translate(W, 0)
+  ctx.scale(-1, 1)
+  ctx.drawImage(video, ox, oy, vw * s, vh * s)
   ctx.restore()
 }
