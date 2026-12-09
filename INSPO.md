@@ -26,3 +26,7 @@ Aggiungi i tuoi link in fondo all'elenco, con una riga che dice perché ti ha co
   Sedici riquadri neri con dati trasformati in linee, nuvole di punti e strisce. Mostra come un dato invisibile può diventare un'immagine.
 - ![Silhouette davanti a una rete di luce](inspo/rete-luminosa.webp)
   Una persona piccola e scura davanti a una rete enorme di fili luminosi, che ricorda un apparato di radici. Dà il senso di scala tra l'individuo e il sistema.
+- [Pinterest](https://it.pinterest.com/pin/1076430748463509216/)
+- [Pinterest](https://it.pinterest.com/pin/1025694883895041788/)
+- [Pinterest](https://it.pinterest.com/pin/689543393005240265/)
+- [Pinterest](https://it.pinterest.com/pin/417638565466104454/)
