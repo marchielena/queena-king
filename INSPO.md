@@ -9,3 +9,11 @@ Aggiungi i tuoi link in fondo all'elenco, con una riga che dice perché ti ha co
 - [Instagram reel](https://www.instagram.com/reels/De1IvFqSihx/)
 - [ASCII flower su 21st.dev](https://21st.dev/@daschinmoyy21/components/ascii-flower)
 - [Instagram reel](https://www.instagram.com/reels/DfJJnfsoXRR/)
+- ![Volto di voxel](inspo/volto-voxel.png)
+  Un volto fatto di cubetti che si sbriciola verso l'alto, come terra che si stacca. Mostra bene il momento in cui la persona inizia a sparire.
+- ![Volto con filamenti simili a radici](inspo/volto-radici.webp)
+  Il volto si scioglie in fili sottili che escono dal viso come radici. È il riferimento più vicino alla trasformazione in pianta.
+- ![Ritratto glitch in bianco e nero](inspo/volto-glitch.webp)
+  Il ritratto cola in strisce verticali e pixel. Utile per l'effetto di una persona che perde i suoi contorni.
+- ![Strada con figure di particelle](inspo/strada-fantasmi.webp)
+  Tre figure fatte di punti di luce in una strada vuota, con fumo verde intorno. Dà l'atmosfera del paese svuotato e abitato da presenze.
