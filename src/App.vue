@@ -100,7 +100,7 @@ function ciclo() {
     disegnaVideoGlitch(ctx, video, { W, H, s, ox, oy }, t)
     scomposizione.disegna(ctx, t)
     disegnaFiore(ctx, fiore, scomposizione.crescita(t), t, par)
-    fase.value = t < 3.8 ? `scomposizione in frammenti · ${frammenti.value.toLocaleString('it-IT')}` : t < 9.5 ? 'generazione del fiore' : 'fiore generato'
+    fase.value = t < 1.2 ? `scomposizione in frammenti · ${frammenti.value.toLocaleString('it-IT')}` : t < 6.3 ? 'generazione del fiore' : 'fiore generato'
     if (t > scomposizione.durata) {
       scomposizione = null
       fiore = null
