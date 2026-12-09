@@ -1,6 +1,7 @@
 <script setup>
 import { onBeforeUnmount, reactive, ref } from 'vue'
-import { creaFaceLandmarker } from './lib/face'
+import { creaFaceLandmarker, creaSegmentatore } from './lib/face'
+import { DURATA, creaScomposizione, disegnaVideoGlitch } from './lib/particelle'
 import { faceColors, faceMeasures } from './lib/measures'
 import { azzeraBlob, trovaBlob } from './lib/blobs'
 import { disegnaHud, zonaPersona } from './lib/hud'
@@ -38,6 +39,10 @@ let inizioPresenza = 0
 let idPresenza = 0
 let blobs = []
 let zona = null
+let segmentatore = null
+let scomposizione = null
+let inizioScomposizione = 0
+const frammenti = ref(0)
 const letture = document.createElement('canvas') // copia non specchiata, solo per leggere i colori
 const lettureCtx = letture.getContext('2d', { willReadFrequently: true })
 
@@ -47,6 +52,11 @@ async function avvia() {
   try {
     stato.value = 'caricamento'
     landmarker = await creaFaceLandmarker()
+    try {
+      segmentatore = await creaSegmentatore()
+    } catch (e) {
+      console.warn('Sagoma non disponibile, la scomposizione userà un ovale:', e)
+    }
     stream = await navigator.mediaDevices.getUserMedia({
       video: { width: { ideal: 1280 }, height: { ideal: 720 }, facingMode: 'user' },
       audio: false,
@@ -75,6 +85,22 @@ function ciclo() {
   const vw = video.videoWidth, vh = video.videoHeight
   const s = Math.max(W / vw, H / vh)
   const ox = (W - vw * s) / 2, oy = (H - vh * s) / 2
+
+  // scomposizione in corso: il video si disfa a strisce e la sagoma si sbriciola in granelli
+  if (scomposizione) {
+    const t = (performance.now() - inizioScomposizione) / 1000
+    ctx.fillStyle = '#000'
+    ctx.fillRect(0, 0, W, H)
+    disegnaVideoGlitch(ctx, video, { W, H, s, ox, oy }, t)
+    scomposizione.disegna(ctx, t)
+    if (t > DURATA) {
+      scomposizione = null
+      ultimaFaccia = null
+      blobs = []
+      stato.value = 'attesa'
+    }
+    return
+  }
 
   // specchio: il video si disegna capovolto in orizzontale e un po' spento
   ctx.fillStyle = '#000'
@@ -122,6 +148,13 @@ function ciclo() {
       p: ultimaFaccia.p, blobs, reg: zona.reg, busto: zona.busto, misure,
       progresso: Math.min(1, (t - inizioPresenza) / 4000), idPresenza, t,
     })
+    // letti tutti i tratti, e passato un attimo: la persona si scompone
+    if (t - inizioPresenza > 4800) {
+      scomposizione = creaScomposizione({ sorgente: video, segmentatore, reg: zona.reg, map: { W, H, s, ox, oy } })
+      inizioScomposizione = performance.now()
+      frammenti.value = scomposizione.n
+      stato.value = 'scomposizione'
+    }
   }
 }
 
@@ -153,6 +186,8 @@ const rgb = (c) => `rgb(${c[0]}, ${c[1]}, ${c[2]})`
 
   <section v-else-if="stato === 'attesa'" class="centro"><p class="attesa">in attesa di una presenza…</p></section>
 
+  <p v-if="stato === 'scomposizione'" class="scritta">scomposizione in frammenti · {{ frammenti.toLocaleString('it-IT') }}</p>
+
   <aside v-if="stato === 'scansione'" class="pannello">
     <h2>scansione · tratti estetici</h2>
     <dl>
@@ -180,6 +215,7 @@ p { max-width: 36rem; line-height: 1.6; margin: 0; color: #aab2bb; }
 @keyframes respiro { 50% { opacity: 0.3; } }
 button { font: inherit; letter-spacing: 0.15em; text-transform: uppercase; font-size: 0.8rem; color: #d7dde4; background: transparent; border: 1px solid #d7dde4; padding: 0.8rem 1.4rem; cursor: pointer; }
 button:hover { background: #d7dde4; color: #000; }
+.scritta { position: fixed; left: 1.5rem; bottom: 1.4rem; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: #8fd9d0; }
 .pannello { position: fixed; left: 1.5rem; top: 1.5rem; width: 16rem; font-size: 0.72rem; line-height: 1.5; background: rgba(0, 0, 0, 0.55); border: 1px solid rgba(215, 221, 228, 0.35); padding: 0.9rem 1rem; }
 h2 { font-weight: 400; font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: #8d97a2; margin: 0 0 0.5rem; }
 h2:not(:first-child) { margin-top: 0.9rem; }
