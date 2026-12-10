@@ -5,7 +5,7 @@
 # 2. SCANSIONE (SCAN secondi): blob tracking sul volto. Intanto misuro 4 numeri del volto
 #    (vedi "DAL VOLTO AL FIORE" sotto). Nell'ULTIMO secondo la persona inizia gia' ad apparire fatta di pixel.
 # 3. TRASFORMAZIONE (TRASF secondi): i pixel si spezzano in particelle e si ricompongono nel fiore.
-# 4. FIORE: resta il fiore dell'identita', con crediti e misure.
+# 4. FIORE: resta il fiore dell'identita'. E' un fiore PROCEDURALE (disegnato da fiore_procedurale.py con i\n#    4 numeri ricavati dal volto); dalla foto del database scelta prende solo i colori, il nome e i crediti.
 # Il tasto 1 chiama ricomincia() e riparte dall'attesa.
 #
 # DAL VOLTO AL FIORE  (solo numeri e distanze, mai colori)
@@ -103,7 +103,8 @@ def _posizioni(m):
 def _obiettivo(pos):
     # Il fiore "ideale" per quelle posizioni: il valore che sta a quella posizione fra tutti i fiori misurati.
     _, ordinati, _ = _fiori()
-    return [ordinati[k][int(round(p * (len(ordinati[k]) - 1)))] for k, p in zip(CHIAVI, pos)]
+    # uso solo la parte centrale (10%-90%): cosi' i fiori non diventano mai troppo piccoli o troppo schiacciati
+    return [ordinati[k][int(round((0.1 + 0.8 * p) * (len(ordinati[k]) - 1)))] for k, p in zip(CHIAVI, pos)]
 
 
 def _riga_scansione():
@@ -122,7 +123,7 @@ def etichetta():
     if base:
         return base
     if st == 'fiore' and _s['fiore']:
-        d = _fiori()[0].get(_s['fiore'])
+        d = _s.get('forma') or _fiori()[0].get(_s['fiore'])
         if d:
             return '3 / 3  FIORE\npetali %d  foglie %d  grandezza %.2f  prospettiva %.2f' % (d['petali'], d['foglie'], d['grandezza'], d['prospettiva'])
     return '3 / 3  FIORE'
@@ -227,17 +228,23 @@ def scegli():
     # 2) Altrimenti e' una persona nuova: la sua combinazione di 4 posizioni (petali, foglie, grandezza,
     #    prospettiva) viene confrontata con quella di ogni fiore; vince il piu' vicino fra quelli non ancora assegnati.
     cf = op('/project1/fiore_dataart/cambia_fiore').module
-    for firma, specie in _s['note']:
+    for firma, specie, forma in _s['note']:
         if math.dist(firma, _s['firma']) < TOLLERANZA:
             _s['fiore'] = specie
-            cf.nuovo(specie)
+            cf.nuovo(specie, forma)
             return
     pos = _posizioni(_s['misure'])
     rango = _fiori()[2]
-    usati = [s for _, s in _s['note']]
+    usati = [n[1] for n in _s['note']]
     candidati = [s for s in rango if s not in usati] or list(rango)
     scelto = min(candidati, key=lambda s: sum((a - b) ** 2 for a, b in zip(pos, rango[s])))
-    _s['note'].append((_s['firma'], scelto))
+    # FORMA del fiore disegnato: i 4 valori ideali per le posizioni del volto (petali, foglie, grandezza, prospettiva)
+    forma = dict(zip(CHIAVI, _obiettivo(pos)))
+    _s['note'].append((_s['firma'], scelto, forma))
     _s['fiore'] = scelto
-    cf.nuovo(scelto)
+    _s['forma'] = forma
+    cf.nuovo(scelto, forma)
+
+
+
 

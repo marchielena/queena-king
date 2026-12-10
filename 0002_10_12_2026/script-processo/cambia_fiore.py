@@ -1,4 +1,4 @@
-# =====================================================================
+﻿# =====================================================================
 # CAMBIA FIORE  (si attiva col tasto 1 della tastiera)
 # 1. legge l'elenco fiori.json dal repository GitHub (database-fiori)
 # 2. sceglie un fiore a caso (diverso da quello attuale)
@@ -45,8 +45,9 @@ def elenco():
     return _stato['elenco']
 
 
-def nuovo(specie=None):
+def nuovo(specie=None, forma=None):
     # Cambia il fiore. Senza argomento: a caso. Con nuovo('Ophrys apifera'): quello indicato.
+    os.makedirs(CARTELLA, exist_ok=True)
     try:
         tutti = elenco()
         if specie:
@@ -59,13 +60,27 @@ def nuovo(specie=None):
         op('/project1/fiore_dataart/crediti').par.text = 'Errore di rete: %s' % errore
         debug('Cambia fiore: errore', errore)
         return None
+    foto = locale
+    if forma:
+        # Fiore PROCEDURALE: disegnato dai numeri del volto; dalla foto scelta prende solo i colori.
+        _stato['n'] = 1 - _stato.get('n', 0)       # due nomi alternati, cosi' TouchDesigner ricarica l'immagine
+        locale = op('/project1/fiore_dataart/fiore_procedurale').module.genera(
+            foto, scelto.get('gruppo'), forma, os.path.join(CARTELLA, 'procedurale%d.png' % _stato['n']))
     _stato['attuale'] = scelto
     op('/project1/fiore_dataart/immagine_fiore').par.file = locale
     nome = scelto['specie'] + (' (%s)' % scelto['nomeComune'] if scelto.get('nomeComune') else '')
     # Crediti: le licenze delle foto chiedono di citare autore e licenza.
-    op('/project1/fiore_dataart/crediti').par.text = '%s  |  %s  |  %s' % (nome, scelto['autore'], scelto['licenza'])
+    if forma:
+        op('/project1/fiore_dataart/crediti').par.text = 'Fiore generato dal volto  |  colori da %s  |  foto: %s, %s' % (nome, scelto['autore'], scelto['licenza'])
+    else:
+        op('/project1/fiore_dataart/crediti').par.text = '%s  |  %s  |  %s' % (nome, scelto['autore'], scelto['licenza'])
     op('/project1/fiore_dataart/logica_dati').module._cache.clear()      # le scritte scelgono pixel nuovi
-    run('op("/project1/fiore_dataart/cambia_fiore").module.scegli_maschera()', delayFrames=6)   # aspetta che la foto sia caricata
+    if forma:
+        # il fiore procedurale ha sfondo nero: basta la luminosita' con soglia bassa
+        P.par.Maschera = 'lumin'
+        P.par.Soglia = 0.06
+    else:
+        run('op("/project1/fiore_dataart/cambia_fiore").module.scegli_maschera()', delayFrames=6)   # aspetta che la foto sia caricata
     return nome
 
 
@@ -99,3 +114,4 @@ def scegli_maschera():
     P.par.Maschera = nome
     P.par.Soglia = max(0.1, min(0.6, meta))       # COSA CAMBIARE: i limiti 0.1 e 0.6
     debug('Maschera scelta:', nome, 'soglia', round(P.par.Soglia.eval(), 2), [(n, round(cc, 2)) for cc, n, _ in risultati])
+
