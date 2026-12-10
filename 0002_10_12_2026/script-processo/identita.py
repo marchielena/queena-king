@@ -1,4 +1,4 @@
-﻿# =====================================================================
+﻿﻿# =====================================================================
 # IDENTITA' -> FIORE  +  REGIA DEL PROCESSO
 # Il processo ha 4 stati, uno dopo l'altro (i passaggi si sovrappongono, niente stacchi):
 # 1. ATTESA: aspetta un volto (per almeno 1 secondo). Si vede la camera.
@@ -196,7 +196,7 @@ def passo():
             _s['tutti'].append(f)
             if f[3] < FRONTALE:
                 _s['campioni'].append(f)
-            _testo('SCANSIONE  %.1f / %d s\n%s' % (min(SCAN, ora - _s['t0']), SCAN, _riga_scansione()))
+            _testo('SCANSIONE  %d / %d s' % (min(SCAN, int(ora - _s['t0']) + 1), SCAN))
             if ora - _s['t0'] >= SCAN and len(_s['tutti']) >= 10:
                 # uso i fotogrammi di fronte; se sono pochi (testa sempre girata) uso tutti quelli raccolti
                 usati = _s['campioni'] if len(_s['campioni']) >= 20 else _s['tutti']
@@ -241,6 +241,8 @@ def scegli():
     _s['note'].append((_s['firma'], scelto))
     _s['fiore'] = scelto
     cf.nuovo(scelto)               # la foto del database scelta, senza modifiche
+
+
 
 
 
