@@ -1,0 +1,182 @@
+[
+  {
+    "specie": "Ophrys apifera",
+    "nomeComune": "vesparia",
+    "gruppo": "orchidee",
+    "file": "immagini/ophrys-apifera.jpg",
+    "autore": "Tuxyso",
+    "licenza": "CC BY-SA 3.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Ophrys_apifera_Bienen-Ragwurz_2014.jpg",
+    "titolo": "File:Ophrys apifera Bienen-Ragwurz 2014.jpg"
+  },
+  {
+    "specie": "Ophrys sphegodes",
+    "nomeComune": "ofride ragno",
+    "gruppo": "orchidee",
+    "file": "immagini/ophrys-sphegodes.jpg",
+    "autore": "Holger Krisp",
+    "licenza": "CC BY 3.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Spinnen-Ragwurz_Ophrys_sphegodes_2.jpg",
+    "titolo": "File:Spinnen-Ragwurz Ophrys sphegodes 2.jpg"
+  },
+  {
+    "specie": "Ophrys bertolonii",
+    "nomeComune": "",
+    "gruppo": "orchidee",
+    "file": "immagini/ophrys-bertolonii.jpg",
+    "autore": "tato grasso",
+    "licenza": "CC BY-SA 3.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Ophrys_bertolonii_Ficuzza_0103.JPG",
+    "titolo": "File:Ophrys bertolonii Ficuzza 0103.JPG"
+  },
+  {
+    "specie": "Ophrys fusca",
+    "nomeComune": "",
+    "gruppo": "orchidee",
+    "file": "immagini/ophrys-fusca.jpg",
+    "autore": "Hans Hillewaert",
+    "licenza": "CC BY-SA 3.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Ophrys_fusca_subsp._funerea_-_(flower_closeup).jpg",
+    "titolo": "File:Ophrys fusca subsp. funerea - (flower closeup).jpg"
+  },
+  {
+    "specie": "Anacamptis morio",
+    "nomeComune": "",
+    "gruppo": "orchidee",
+    "file": "immagini/anacamptis-morio.jpg",
+    "autore": "Didier Desouens",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Anacamptis_morio_hampe.jpg",
+    "titolo": "File:Anacamptis morio hampe.jpg"
+  },
+  {
+    "specie": "Anacamptis pyramidalis",
+    "nomeComune": "orchidea piramidale",
+    "gruppo": "orchidee",
+    "file": "immagini/anacamptis-pyramidalis.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:(MHNT)_Anacamptis_pyramidalis_-_Inflorescence.jpg",
+    "titolo": "File:(MHNT) Anacamptis pyramidalis - Inflorescence.jpg"
+  },
+  {
+    "specie": "Anacamptis coriophora",
+    "nomeComune": "",
+    "gruppo": "orchidee",
+    "file": "immagini/anacamptis-coriophora.jpg",
+    "autore": "Vahe Martirosyan from Glendale, CA, USA",
+    "licenza": "CC BY 2.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Anacamptis_coriophora_(Orchis_coriophora),_Tsaghkadzor,_in_culture,_2012.06.22_(29067292560).jpg",
+    "titolo": "File:Anacamptis coriophora (Orchis coriophora), Tsaghkadzor, in culture, 2012.06.22 (29067292560).jpg"
+  },
+  {
+    "specie": "Orchis purpurea",
+    "nomeComune": "",
+    "gruppo": "orchidee",
+    "file": "immagini/orchis-purpurea.jpg",
+    "autore": "Flocci Nivis",
+    "licenza": "CC BY 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:20210508_Orchis_purpurea_04.jpg",
+    "titolo": "File:20210508 Orchis purpurea 04.jpg"
+  },
+  {
+    "specie": "Orchis simia",
+    "nomeComune": "orchide omiciattolo",
+    "gruppo": "orchidee",
+    "file": "immagini/orchis-simia.jpg",
+    "autore": "Krzysztof Golik",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Inflorescence_of_Orchis_simia_12.jpg",
+    "titolo": "File:Inflorescence of Orchis simia 12.jpg"
+  },
+  {
+    "specie": "Orchis anthropophora",
+    "nomeComune": "uomo impiccato",
+    "gruppo": "orchidee",
+    "file": "immagini/orchis-anthropophora.jpg",
+    "autore": "Hans Hillewaert",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Aceras_anthropophora_(detail).jpg",
+    "titolo": "File:Aceras anthropophora (detail).jpg"
+  },
+  {
+    "specie": "Serapias vomeracea",
+    "nomeComune": "",
+    "gruppo": "orchidee",
+    "file": "immagini/serapias-vomeracea.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:(MHNT)_Serapias_vomeracea_-_Inflorescence.jpg",
+    "titolo": "File:(MHNT) Serapias vomeracea - Inflorescence.jpg"
+  },
+  {
+    "specie": "Himantoglossum adriaticum",
+    "nomeComune": "",
+    "gruppo": "orchidee",
+    "file": "immagini/himantoglossum-adriaticum.jpg",
+    "autore": "Bouke ten Cate",
+    "licenza": "CC BY 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Adriatic_lizard_orchid_-_Himantoglossum_adriaticum_7.jpg",
+    "titolo": "File:Adriatic lizard orchid - Himantoglossum adriaticum 7.jpg"
+  },
+  {
+    "specie": "Platanthera bifolia",
+    "nomeComune": "",
+    "gruppo": "orchidee",
+    "file": "immagini/platanthera-bifolia.jpg",
+    "autore": "Hans Hillewaert",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Platanthera_bifolia_(flower).jpg",
+    "titolo": "File:Platanthera bifolia (flower).jpg"
+  },
+  {
+    "specie": "Dactylorhiza maculata",
+    "nomeComune": "",
+    "gruppo": "orchidee",
+    "file": "immagini/dactylorhiza-maculata.jpg",
+    "autore": "Dominicus Johannes Bergsma",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Gevlekte_orchis_(Dactylorhiza_maculata)._Locatie._Nationaal_Park_Lauwersmeer_02.jpg",
+    "titolo": "File:Gevlekte orchis (Dactylorhiza maculata). Locatie. Nationaal Park Lauwersmeer 02.jpg"
+  },
+  {
+    "specie": "Cephalanthera longifolia",
+    "nomeComune": "",
+    "gruppo": "orchidee",
+    "file": "immagini/cephalanthera-longifolia.jpg",
+    "autore": "Bernd Haynold",
+    "licenza": "CC BY-SA 3.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Cephalanthera_longifolia_plant100604.jpg",
+    "titolo": "File:Cephalanthera longifolia plant100604.jpg"
+  },
+  {
+    "specie": "Cephalanthera rubra",
+    "nomeComune": "",
+    "gruppo": "orchidee",
+    "file": "immagini/cephalanthera-rubra.jpg",
+    "autore": "Uoaei1",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Cephalanthera_rubra_Ulrichsberg_20240704.jpg",
+    "titolo": "File:Cephalanthera rubra Ulrichsberg 20240704.jpg"
+  },
+  {
+    "specie": "Limodorum abortivum",
+    "nomeComune": "",
+    "gruppo": "orchidee",
+    "file": "immagini/limodorum-abortivum.jpg",
+    "autore": "Robert Flogaus-Faust",
+    "licenza": "CC BY 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Limodorum_abortivum_RF.jpg",
+    "titolo": "File:Limodorum abortivum RF.jpg"
+  },
+  {
+    "specie": "Spiranthes spiralis",
+    "nomeComune": "",
+    "gruppo": "orchidee",
+    "file": "immagini/spiranthes-spiralis.jpg",
+    "autore": "Didier Descouens",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Spiranthes_spiralis_MHNT_Fleurs.jpg",
+    "titolo": "File:Spiranthes spiralis MHNT Fleurs.jpg"
+  }
+]
