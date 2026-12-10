@@ -251,7 +251,7 @@ const rgb = (c) => `rgb(${c[0]}, ${c[1]}, ${c[2]})`
 
   <section v-if="stato === 'start'" class="centro">
     <h1>Giardino delle presenze</h1>
-    <p>Metti la testa e metà busto davanti alla videocamera.<br />Le immagini non lasciano questo computer e non vengono salvate: vengono letti solo dei numeri.</p>
+    <p>Metti la testa e metà busto davanti alla videocamera.<br />La tua immagine non viene conservata. Ne vengono ricavati dei numeri, le misure e i colori del tuo volto, che restano nell’archivio come nutriente.</p>
     <button @click="avvia">Avvia la videocamera</button>
   </section>
 
