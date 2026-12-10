@@ -11,3 +11,9 @@ Deus ex machina (espressione latina che significa letteralmente «dio dalla macc
 quindi
 
 Flora ex machina : inteso come espediente narrativo in cui l'oggetto compare NON per risolvere una situazione difficile, ma per far prendere coscienza della tale
+
+## payoff-ipotesi
+
+1. Appunti per un’economia dell’estrazione
+2. Anatomia di un ecosistema parassitario
+3. Di ciò che fiorisce a nostre spese
