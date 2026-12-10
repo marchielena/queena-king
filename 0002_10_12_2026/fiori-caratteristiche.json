@@ -1,0 +1,1178 @@
+{
+ "Ophrys apifera": {
+  "petali": 3,
+  "foglie": 0,
+  "grandezza": 0.0595,
+  "prospettiva": 0.37,
+  "riempimento": 0.011
+ },
+ "Ophrys sphegodes": {
+  "petali": 4,
+  "foglie": 3,
+  "grandezza": 0.1838,
+  "prospettiva": 0.695,
+  "riempimento": 0.135
+ },
+ "Ophrys bertolonii": {
+  "petali": 6,
+  "foglie": 1,
+  "grandezza": 0.1274,
+  "prospettiva": 0.868,
+  "riempimento": 0.097
+ },
+ "Ophrys fusca": {
+  "petali": 4,
+  "foglie": 2,
+  "grandezza": 0.1747,
+  "prospettiva": 0.441,
+  "riempimento": 0.122
+ },
+ "Anacamptis morio": {
+  "petali": 7,
+  "foglie": 0,
+  "grandezza": 0.1008,
+  "prospettiva": 0.522,
+  "riempimento": 0.071
+ },
+ "Anacamptis pyramidalis": {
+  "petali": 4,
+  "foglie": 0,
+  "grandezza": 0.1766,
+  "prospettiva": 0.61,
+  "riempimento": 0.125
+ },
+ "Anacamptis coriophora": {
+  "petali": 7,
+  "foglie": 0,
+  "grandezza": 0.1182,
+  "prospettiva": 0.337,
+  "riempimento": 0.098
+ },
+ "Orchis purpurea": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.1681,
+  "prospettiva": 0.551,
+  "riempimento": 0.141
+ },
+ "Orchis simia": {
+  "petali": 8,
+  "foglie": 1,
+  "grandezza": 0.0923,
+  "prospettiva": 0.628,
+  "riempimento": 0.068
+ },
+ "Orchis anthropophora": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.1846,
+  "prospettiva": 0.416,
+  "riempimento": 0.17
+ },
+ "Serapias vomeracea": {
+  "petali": 3,
+  "foglie": 0,
+  "grandezza": 0.1646,
+  "prospettiva": 0.272,
+  "riempimento": 0.081
+ },
+ "Himantoglossum adriaticum": {
+  "petali": 6,
+  "foglie": 1,
+  "grandezza": 0.0869,
+  "prospettiva": 0.66,
+  "riempimento": 0.045
+ },
+ "Platanthera bifolia": {
+  "petali": 4,
+  "foglie": 2,
+  "grandezza": 0.0854,
+  "prospettiva": 0.367,
+  "riempimento": 0.029
+ },
+ "Dactylorhiza maculata": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.1109,
+  "prospettiva": 0.341,
+  "riempimento": 0.061
+ },
+ "Cephalanthera longifolia": {
+  "petali": 12,
+  "foglie": 0,
+  "grandezza": 0.0238,
+  "prospettiva": 0.695,
+  "riempimento": 0.007
+ },
+ "Cephalanthera rubra": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.0367,
+  "prospettiva": 0.592,
+  "riempimento": 0.007
+ },
+ "Limodorum abortivum": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.1694,
+  "prospettiva": 0.658,
+  "riempimento": 0.144
+ },
+ "Spiranthes spiralis": {
+  "petali": 5,
+  "foglie": 4,
+  "grandezza": 0.0915,
+  "prospettiva": 0.936,
+  "riempimento": 0.042
+ },
+ "Lilium bulbiferum": {
+  "petali": 6,
+  "foglie": 1,
+  "grandezza": 0.2404,
+  "prospettiva": 0.889,
+  "riempimento": 0.347
+ },
+ "Lilium candidum": {
+  "petali": 8,
+  "foglie": 0,
+  "grandezza": 0.1421,
+  "prospettiva": 0.937,
+  "riempimento": 0.161
+ },
+ "Lilium martagon": {
+  "petali": 10,
+  "foglie": 2,
+  "grandezza": 0.0325,
+  "prospettiva": 0.789,
+  "riempimento": 0.011
+ },
+ "Iris florentina": {
+  "petali": 5,
+  "foglie": 1,
+  "grandezza": 0.1545,
+  "prospettiva": 0.649,
+  "riempimento": 0.119
+ },
+ "Iris germanica": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.2145,
+  "prospettiva": 0.758,
+  "riempimento": 0.276
+ },
+ "Gladiolus italicus": {
+  "petali": 4,
+  "foglie": 1,
+  "grandezza": 0.1971,
+  "prospettiva": 0.82,
+  "riempimento": 0.155
+ },
+ "Crocus vernus": {
+  "petali": 5,
+  "foglie": 1,
+  "grandezza": 0.1629,
+  "prospettiva": 0.727,
+  "riempimento": 0.133
+ },
+ "Crocus biflorus": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.1672,
+  "prospettiva": 0.609,
+  "riempimento": 0.168
+ },
+ "Narcissus pseudonarcissus": {
+  "petali": 6,
+  "foglie": 6,
+  "grandezza": 0.1441,
+  "prospettiva": 0.838,
+  "riempimento": 0.125
+ },
+ "Narcissus tazetta": {
+  "petali": 4,
+  "foglie": 2,
+  "grandezza": 0.1538,
+  "prospettiva": 0.492,
+  "riempimento": 0.095
+ },
+ "Galanthus nivalis": {
+  "petali": 3,
+  "foglie": 1,
+  "grandezza": 0.1248,
+  "prospettiva": 0.764,
+  "riempimento": 0.047
+ },
+ "Sternbergia lutea": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.2792,
+  "prospettiva": 0.869,
+  "riempimento": 0.39
+ },
+ "Colchicum autumnale": {
+  "petali": 3,
+  "foglie": 1,
+  "grandezza": 0.2196,
+  "prospettiva": 0.932,
+  "riempimento": 0.145
+ },
+ "Allium roseum": {
+  "petali": 11,
+  "foglie": 1,
+  "grandezza": 0.1686,
+  "prospettiva": 0.708,
+  "riempimento": 0.313
+ },
+ "Allium sphaerocephalon": {
+  "petali": 10,
+  "foglie": 0,
+  "grandezza": 0.1719,
+  "prospettiva": 0.847,
+  "riempimento": 0.295
+ },
+ "Allium ursinum": {
+  "petali": 8,
+  "foglie": 1,
+  "grandezza": 0.0636,
+  "prospettiva": 0.661,
+  "riempimento": 0.032
+ },
+ "Muscari comosum": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.0996,
+  "prospettiva": 0.803,
+  "riempimento": 0.05
+ },
+ "Muscari neglectum": {
+  "petali": 4,
+  "foglie": 0,
+  "grandezza": 0.1006,
+  "prospettiva": 0.256,
+  "riempimento": 0.04
+ },
+ "Scilla bifolia": {
+  "petali": 8,
+  "foglie": 2,
+  "grandezza": 0.0856,
+  "prospettiva": 0.561,
+  "riempimento": 0.059
+ },
+ "Hemerocallis fulva": {
+  "petali": 8,
+  "foglie": 0,
+  "grandezza": 0.1849,
+  "prospettiva": 0.745,
+  "riempimento": 0.273
+ },
+ "Anemone coronaria": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.2629,
+  "prospettiva": 0.593,
+  "riempimento": 0.346
+ },
+ "Anemone hortensis": {
+  "petali": 9,
+  "foglie": 0,
+  "grandezza": 0.2132,
+  "prospettiva": 0.944,
+  "riempimento": 0.409
+ },
+ "Hepatica nobilis": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.2346,
+  "prospettiva": 0.933,
+  "riempimento": 0.33
+ },
+ "Adonis annua": {
+  "petali": 8,
+  "foglie": 0,
+  "grandezza": 0.1966,
+  "prospettiva": 0.964,
+  "riempimento": 0.309
+ },
+ "Helleborus viridis": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.2525,
+  "prospettiva": 0.853,
+  "riempimento": 0.319
+ },
+ "Helleborus foetidus": {
+  "petali": 12,
+  "foglie": 4,
+  "grandezza": 0.0244,
+  "prospettiva": 0.602,
+  "riempimento": 0.007
+ },
+ "Eranthis hyemalis": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.2584,
+  "prospettiva": 0.872,
+  "riempimento": 0.334
+ },
+ "Nigella damascena": {
+  "petali": 4,
+  "foglie": 1,
+  "grandezza": 0.0373,
+  "prospettiva": 0.313,
+  "riempimento": 0.006
+ },
+ "Clematis vitalba": {
+  "petali": 3,
+  "foglie": 8,
+  "grandezza": 0.0508,
+  "prospettiva": 0.51,
+  "riempimento": 0.008
+ },
+ "Clematis flammula": {
+  "petali": 5,
+  "foglie": 1,
+  "grandezza": 0.1579,
+  "prospettiva": 0.485,
+  "riempimento": 0.125
+ },
+ "Clematis viticella": {
+  "petali": 7,
+  "foglie": 0,
+  "grandezza": 0.1964,
+  "prospettiva": 0.866,
+  "riempimento": 0.27
+ },
+ "Consolida regalis": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.1293,
+  "prospettiva": 0.441,
+  "riempimento": 0.084
+ },
+ "Ranunculus ficaria": {
+  "petali": 10,
+  "foglie": 0,
+  "grandezza": 0.1894,
+  "prospettiva": 0.666,
+  "riempimento": 0.359
+ },
+ "Ranunculus repens": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.2613,
+  "prospettiva": 0.96,
+  "riempimento": 0.41
+ },
+ "Papaver rhoeas": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.2952,
+  "prospettiva": 0.75,
+  "riempimento": 0.523
+ },
+ "Papaver dubium": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.2723,
+  "prospettiva": 0.872,
+  "riempimento": 0.371
+ },
+ "Viola odorata": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.2628,
+  "prospettiva": 0.842,
+  "riempimento": 0.345
+ },
+ "Viola tricolor": {
+  "petali": 7,
+  "foglie": 0,
+  "grandezza": 0.2005,
+  "prospettiva": 0.791,
+  "riempimento": 0.281
+ },
+ "Viola alba": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.2112,
+  "prospettiva": 0.771,
+  "riempimento": 0.223
+ },
+ "Viola reichenbachiana": {
+  "petali": 4,
+  "foglie": 0,
+  "grandezza": 0.3454,
+  "prospettiva": 0.672,
+  "riempimento": 0.477
+ },
+ "Cyclamen hederifolium": {
+  "petali": 8,
+  "foglie": 0,
+  "grandezza": 0.1561,
+  "prospettiva": 0.754,
+  "riempimento": 0.195
+ },
+ "Cyclamen repandum": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.0908,
+  "prospettiva": 0.597,
+  "riempimento": 0.041
+ },
+ "Primula vulgaris": {
+  "petali": 7,
+  "foglie": 0,
+  "grandezza": 0.2403,
+  "prospettiva": 0.666,
+  "riempimento": 0.404
+ },
+ "Anagallis arvensis": {
+  "petali": 7,
+  "foglie": 0,
+  "grandezza": 0.1891,
+  "prospettiva": 0.836,
+  "riempimento": 0.25
+ },
+ "Campanula persicifolia": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.1744,
+  "prospettiva": 0.922,
+  "riempimento": 0.182
+ },
+ "Campanula trachelium": {
+  "petali": 6,
+  "foglie": 2,
+  "grandezza": 0.0649,
+  "prospettiva": 0.543,
+  "riempimento": 0.025
+ },
+ "Campanula glomerata": {
+  "petali": 5,
+  "foglie": 1,
+  "grandezza": 0.1336,
+  "prospettiva": 0.451,
+  "riempimento": 0.089
+ },
+ "Campanula portenschlagiana": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.1892,
+  "prospettiva": 0.84,
+  "riempimento": 0.215
+ },
+ "Legousia speculum-veneris": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.2622,
+  "prospettiva": 0.936,
+  "riempimento": 0.344
+ },
+ "Centaurium erythraea": {
+  "petali": 6,
+  "foglie": 1,
+  "grandezza": 0.1623,
+  "prospettiva": 0.712,
+  "riempimento": 0.158
+ },
+ "Blackstonia perfoliata": {
+  "petali": 9,
+  "foglie": 0,
+  "grandezza": 0.0528,
+  "prospettiva": 0.638,
+  "riempimento": 0.025
+ },
+ "Geranium sanguineum": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.2424,
+  "prospettiva": 0.734,
+  "riempimento": 0.294
+ },
+ "Geranium robertianum": {
+  "petali": 4,
+  "foglie": 4,
+  "grandezza": 0.1341,
+  "prospettiva": 0.431,
+  "riempimento": 0.072
+ },
+ "Geranium pyrenaicum": {
+  "petali": 8,
+  "foglie": 0,
+  "grandezza": 0.0929,
+  "prospettiva": 0.584,
+  "riempimento": 0.069
+ },
+ "Erodium cicutarium": {
+  "petali": 7,
+  "foglie": 0,
+  "grandezza": 0.1957,
+  "prospettiva": 0.717,
+  "riempimento": 0.268
+ },
+ "Cistus creticus": {
+  "petali": 8,
+  "foglie": 0,
+  "grandezza": 0.2118,
+  "prospettiva": 0.937,
+  "riempimento": 0.359
+ },
+ "Helianthemum nummularium": {
+  "petali": 5,
+  "foglie": 6,
+  "grandezza": 0.12,
+  "prospettiva": 0.748,
+  "riempimento": 0.072
+ },
+ "Linum tenuifolium": {
+  "petali": 7,
+  "foglie": 0,
+  "grandezza": 0.236,
+  "prospettiva": 0.962,
+  "riempimento": 0.39
+ },
+ "Linum bienne": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.2724,
+  "prospettiva": 0.79,
+  "riempimento": 0.371
+ },
+ "Hypericum perforatum": {
+  "petali": 6,
+  "foglie": 1,
+  "grandezza": 0.2031,
+  "prospettiva": 0.577,
+  "riempimento": 0.248
+ },
+ "Malva sylvestris": {
+  "petali": 8,
+  "foglie": 1,
+  "grandezza": 0.1357,
+  "prospettiva": 0.953,
+  "riempimento": 0.147
+ },
+ "Alcea rosea": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.1878,
+  "prospettiva": 0.681,
+  "riempimento": 0.176
+ },
+ "Oenothera biennis": {
+  "petali": 5,
+  "foglie": 2,
+  "grandezza": 0.0871,
+  "prospettiva": 0.437,
+  "riempimento": 0.038
+ },
+ "Epilobium hirsutum": {
+  "petali": 7,
+  "foglie": 0,
+  "grandezza": 0.2445,
+  "prospettiva": 0.828,
+  "riempimento": 0.419
+ },
+ "Rosa canina": {
+  "petali": 6,
+  "foglie": 1,
+  "grandezza": 0.2377,
+  "prospettiva": 0.485,
+  "riempimento": 0.339
+ },
+ "Rosa gallica": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.2461,
+  "prospettiva": 0.828,
+  "riempimento": 0.363
+ },
+ "Rosa sempervirens": {
+  "petali": 6,
+  "foglie": 4,
+  "grandezza": 0.1202,
+  "prospettiva": 0.608,
+  "riempimento": 0.087
+ },
+ "Rosa arvensis": {
+  "petali": 8,
+  "foglie": 1,
+  "grandezza": 0.2112,
+  "prospettiva": 0.798,
+  "riempimento": 0.357
+ },
+ "Potentilla recta": {
+  "petali": 8,
+  "foglie": 1,
+  "grandezza": 0.0992,
+  "prospettiva": 0.603,
+  "riempimento": 0.079
+ },
+ "Potentilla reptans": {
+  "petali": 4,
+  "foglie": 5,
+  "grandezza": 0.1058,
+  "prospettiva": 0.508,
+  "riempimento": 0.045
+ },
+ "Filipendula vulgaris": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.0376,
+  "prospettiva": 0.482,
+  "riempimento": 0.008
+ },
+ "Prunus spinosa": {
+  "petali": 7,
+  "foglie": 0,
+  "grandezza": 0.1542,
+  "prospettiva": 0.593,
+  "riempimento": 0.166
+ },
+ "Prunus dulcis": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.3029,
+  "prospettiva": 0.807,
+  "riempimento": 0.459
+ },
+ "Cercis siliquastrum": {
+  "petali": 9,
+  "foglie": 0,
+  "grandezza": 0.0929,
+  "prospettiva": 0.482,
+  "riempimento": 0.078
+ },
+ "Laburnum anagyroides": {
+  "petali": 4,
+  "foglie": 0,
+  "grandezza": 0.1479,
+  "prospettiva": 0.802,
+  "riempimento": 0.087
+ },
+ "Spartium junceum": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.2634,
+  "prospettiva": 0.712,
+  "riempimento": 0.347
+ },
+ "Lathyrus latifolius": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.1291,
+  "prospettiva": 0.56,
+  "riempimento": 0.083
+ },
+ "Lathyrus vernus": {
+  "petali": 6,
+  "foglie": 4,
+  "grandezza": 0.0364,
+  "prospettiva": 0.671,
+  "riempimento": 0.008
+ },
+ "Lathyrus niger": {
+  "petali": 7,
+  "foglie": 3,
+  "grandezza": 0.0713,
+  "prospettiva": 0.722,
+  "riempimento": 0.036
+ },
+ "Trifolium pratense": {
+  "petali": 6,
+  "foglie": 2,
+  "grandezza": 0.0894,
+  "prospettiva": 0.913,
+  "riempimento": 0.048
+ },
+ "Trifolium incarnatum": {
+  "petali": 4,
+  "foglie": 0,
+  "grandezza": 0.1749,
+  "prospettiva": 0.422,
+  "riempimento": 0.122
+ },
+ "Vicia cracca": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.1643,
+  "prospettiva": 0.408,
+  "riempimento": 0.162
+ },
+ "Lotus corniculatus": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.1779,
+  "prospettiva": 0.874,
+  "riempimento": 0.19
+ },
+ "Anthyllis vulneraria": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.2612,
+  "prospettiva": 0.623,
+  "riempimento": 0.409
+ },
+ "Salvia pratensis": {
+  "petali": 3,
+  "foglie": 2,
+  "grandezza": 0.1829,
+  "prospettiva": 0.802,
+  "riempimento": 0.1
+ },
+ "Salvia glutinosa": {
+  "petali": 7,
+  "foglie": 0,
+  "grandezza": 0.1178,
+  "prospettiva": 0.445,
+  "riempimento": 0.097
+ },
+ "Lamium maculatum": {
+  "petali": 7,
+  "foglie": 5,
+  "grandezza": 0.0495,
+  "prospettiva": 0.606,
+  "riempimento": 0.017
+ },
+ "Lamium album": {
+  "petali": 8,
+  "foglie": 0,
+  "grandezza": 0.1129,
+  "prospettiva": 0.64,
+  "riempimento": 0.102
+ },
+ "Ajuga reptans": {
+  "petali": 5,
+  "foglie": 3,
+  "grandezza": 0.0773,
+  "prospettiva": 0.292,
+  "riempimento": 0.03
+ },
+ "Origanum vulgare": {
+  "petali": 8,
+  "foglie": 2,
+  "grandezza": 0.2038,
+  "prospettiva": 0.736,
+  "riempimento": 0.332
+ },
+ "Thymus praecox": {
+  "petali": 9,
+  "foglie": 0,
+  "grandezza": 0.1741,
+  "prospettiva": 0.806,
+  "riempimento": 0.273
+ },
+ "Teucrium chamaedrys": {
+  "petali": 5,
+  "foglie": 2,
+  "grandezza": 0.109,
+  "prospettiva": 0.738,
+  "riempimento": 0.059
+ },
+ "Stachys officinalis": {
+  "petali": 9,
+  "foglie": 0,
+  "grandezza": 0.0918,
+  "prospettiva": 0.674,
+  "riempimento": 0.076
+ },
+ "Prunella vulgaris": {
+  "petali": 3,
+  "foglie": 1,
+  "grandezza": 0.1093,
+  "prospettiva": 0.487,
+  "riempimento": 0.036
+ },
+ "Borago officinalis": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.1685,
+  "prospettiva": 0.731,
+  "riempimento": 0.17
+ },
+ "Anchusa azurea": {
+  "petali": 7,
+  "foglie": 1,
+  "grandezza": 0.0374,
+  "prospettiva": 0.575,
+  "riempimento": 0.01
+ },
+ "Echium vulgare": {
+  "petali": 9,
+  "foglie": 1,
+  "grandezza": 0.0425,
+  "prospettiva": 0.409,
+  "riempimento": 0.016
+ },
+ "Cerinthe major": {
+  "petali": 4,
+  "foglie": 2,
+  "grandezza": 0.1933,
+  "prospettiva": 0.568,
+  "riempimento": 0.149
+ },
+ "Pulmonaria officinalis": {
+  "petali": 7,
+  "foglie": 0,
+  "grandezza": 0.1317,
+  "prospettiva": 0.653,
+  "riempimento": 0.121
+ },
+ "Myosotis arvensis": {
+  "petali": 10,
+  "foglie": 0,
+  "grandezza": 0.0512,
+  "prospettiva": 0.729,
+  "riempimento": 0.026
+ },
+ "Centranthus ruber": {
+  "petali": 4,
+  "foglie": 0,
+  "grandezza": 0.2468,
+  "prospettiva": 0.835,
+  "riempimento": 0.244
+ },
+ "Scabiosa columbaria": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.2512,
+  "prospettiva": 0.955,
+  "riempimento": 0.379
+ },
+ "Knautia arvensis": {
+  "petali": 12,
+  "foglie": 0,
+  "grandezza": 0.1699,
+  "prospettiva": 0.92,
+  "riempimento": 0.346
+ },
+ "Sixalix atropurpurea": {
+  "petali": 12,
+  "foglie": 0,
+  "grandezza": 0.1516,
+  "prospettiva": 0.906,
+  "riempimento": 0.276
+ },
+ "Lonicera caprifolium": {
+  "petali": 3,
+  "foglie": 0,
+  "grandezza": 0.0926,
+  "prospettiva": 0.201,
+  "riempimento": 0.026
+ },
+ "Convolvulus tricolor": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.3147,
+  "prospettiva": 0.818,
+  "riempimento": 0.495
+ },
+ "Calystegia sepium": {
+  "petali": 5,
+  "foglie": 1,
+  "grandezza": 0.2833,
+  "prospettiva": 0.902,
+  "riempimento": 0.401
+ },
+ "Ipomoea purpurea": {
+  "petali": 4,
+  "foglie": 0,
+  "grandezza": 0.3327,
+  "prospettiva": 0.925,
+  "riempimento": 0.443
+ },
+ "Digitalis lutea": {
+  "petali": 11,
+  "foglie": 0,
+  "grandezza": 0.04,
+  "prospettiva": 0.7,
+  "riempimento": 0.018
+ },
+ "Antirrhinum majus": {
+  "petali": 4,
+  "foglie": 0,
+  "grandezza": 0.1025,
+  "prospettiva": 0.626,
+  "riempimento": 0.042
+ },
+ "Verbascum thapsus": {
+  "petali": 4,
+  "foglie": 0,
+  "grandezza": 0.127,
+  "prospettiva": 0.249,
+  "riempimento": 0.064
+ },
+ "Buddleja davidii": {
+  "petali": 4,
+  "foglie": 0,
+  "grandezza": 0.1773,
+  "prospettiva": 0.457,
+  "riempimento": 0.126
+ },
+ "Nerium oleander": {
+  "petali": 4,
+  "foglie": 3,
+  "grandezza": 0.105,
+  "prospettiva": 0.574,
+  "riempimento": 0.044
+ },
+ "Vinca major": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.1584,
+  "prospettiva": 0.931,
+  "riempimento": 0.125
+ },
+ "Vinca minor": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.2391,
+  "prospettiva": 0.998,
+  "riempimento": 0.286
+ },
+ "Dianthus sylvestris": {
+  "petali": 13,
+  "foglie": 0,
+  "grandezza": 0.1671,
+  "prospettiva": 0.622,
+  "riempimento": 0.363
+ },
+ "Dianthus armeria": {
+  "petali": 9,
+  "foglie": 0,
+  "grandezza": 0.1431,
+  "prospettiva": 0.686,
+  "riempimento": 0.184
+ },
+ "Dianthus caryophyllus": {
+  "petali": 3,
+  "foglie": 0,
+  "grandezza": 0.4125,
+  "prospettiva": 0.672,
+  "riempimento": 0.511
+ },
+ "Silene flos-cuculi": {
+  "petali": 12,
+  "foglie": 0,
+  "grandezza": 0.078,
+  "prospettiva": 0.937,
+  "riempimento": 0.073
+ },
+ "Saponaria officinalis": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.1729,
+  "prospettiva": 0.433,
+  "riempimento": 0.15
+ },
+ "Saponaria ocymoides": {
+  "petali": 9,
+  "foglie": 1,
+  "grandezza": 0.1044,
+  "prospettiva": 0.897,
+  "riempimento": 0.098
+ },
+ "Hesperis matronalis": {
+  "petali": 8,
+  "foglie": 2,
+  "grandezza": 0.0289,
+  "prospettiva": 0.68,
+  "riempimento": 0.007
+ },
+ "Lunaria annua": {
+  "petali": 9,
+  "foglie": 0,
+  "grandezza": 0.027,
+  "prospettiva": 0.742,
+  "riempimento": 0.007
+ },
+ "Erysimum cheiri": {
+  "petali": 9,
+  "foglie": 5,
+  "grandezza": 0.0662,
+  "prospettiva": 0.803,
+  "riempimento": 0.039
+ },
+ "Iberis sempervirens": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.1487,
+  "prospettiva": 0.627,
+  "riempimento": 0.111
+ },
+ "Calluna vulgaris": {
+  "petali": 4,
+  "foglie": 0,
+  "grandezza": 0.2071,
+  "prospettiva": 0.497,
+  "riempimento": 0.172
+ },
+ "Erica arborea": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.1087,
+  "prospettiva": 0.277,
+  "riempimento": 0.059
+ },
+ "Sedum album": {
+  "petali": 6,
+  "foglie": 2,
+  "grandezza": 0.0424,
+  "prospettiva": 0.715,
+  "riempimento": 0.011
+ },
+ "Sempervivum tectorum": {
+  "petali": 7,
+  "foglie": 2,
+  "grandezza": 0.1322,
+  "prospettiva": 0.916,
+  "riempimento": 0.122
+ },
+ "Bellis perennis": {
+  "petali": 3,
+  "foglie": 4,
+  "grandezza": 0.1183,
+  "prospettiva": 0.318,
+  "riempimento": 0.042
+ },
+ "Leucanthemum vulgare": {
+  "petali": 14,
+  "foglie": 0,
+  "grandezza": 0.1576,
+  "prospettiva": 0.965,
+  "riempimento": 0.348
+ },
+ "Matricaria chamomilla": {
+  "petali": 4,
+  "foglie": 0,
+  "grandezza": 0.1147,
+  "prospettiva": 0.465,
+  "riempimento": 0.053
+ },
+ "Calendula officinalis": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.2024,
+  "prospettiva": 0.988,
+  "riempimento": 0.246
+ },
+ "Cyanus segetum": {
+  "petali": 16,
+  "foglie": 0,
+  "grandezza": 0.117,
+  "prospettiva": 0.924,
+  "riempimento": 0.219
+ },
+ "Centaurea scabiosa": {
+  "petali": 9,
+  "foglie": 0,
+  "grandezza": 0.074,
+  "prospettiva": 0.624,
+  "riempimento": 0.049
+ },
+ "Centaurea jacea": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.1801,
+  "prospettiva": 0.83,
+  "riempimento": 0.195
+ },
+ "Cichorium intybus": {
+  "petali": 11,
+  "foglie": 0,
+  "grandezza": 0.1783,
+  "prospettiva": 0.948,
+  "riempimento": 0.35
+ },
+ "Cynara cardunculus": {
+  "petali": 12,
+  "foglie": 0,
+  "grandezza": 0.1592,
+  "prospettiva": 0.97,
+  "riempimento": 0.304
+ },
+ "Carlina vulgaris": {
+  "petali": 8,
+  "foglie": 0,
+  "grandezza": 0.1772,
+  "prospettiva": 0.913,
+  "riempimento": 0.251
+ },
+ "Achillea millefolium": {
+  "petali": 8,
+  "foglie": 0,
+  "grandezza": 0.2066,
+  "prospettiva": 0.932,
+  "riempimento": 0.341
+ },
+ "Helichrysum italicum": {
+  "petali": 6,
+  "foglie": 2,
+  "grandezza": 0.0425,
+  "prospettiva": 0.241,
+  "riempimento": 0.011
+ },
+ "Inula helenium": {
+  "petali": 6,
+  "foglie": 2,
+  "grandezza": 0.0316,
+  "prospettiva": 0.4,
+  "riempimento": 0.006
+ },
+ "Pulicaria dysenterica": {
+  "petali": 12,
+  "foglie": 0,
+  "grandezza": 0.177,
+  "prospettiva": 0.979,
+  "riempimento": 0.376
+ },
+ "Solidago virgaurea": {
+  "petali": 5,
+  "foglie": 0,
+  "grandezza": 0.1328,
+  "prospettiva": 0.317,
+  "riempimento": 0.088
+ },
+ "Tagetes erecta": {
+  "petali": 11,
+  "foglie": 0,
+  "grandezza": 0.1687,
+  "prospettiva": 0.877,
+  "riempimento": 0.313
+ },
+ "Cota tinctoria": {
+  "petali": 5,
+  "foglie": 7,
+  "grandezza": 0.1261,
+  "prospettiva": 0.578,
+  "riempimento": 0.08
+ },
+ "Taraxacum officinale": {
+  "petali": 7,
+  "foglie": 2,
+  "grandezza": 0.0743,
+  "prospettiva": 0.701,
+  "riempimento": 0.039
+ },
+ "Tussilago farfara": {
+  "petali": 7,
+  "foglie": 4,
+  "grandezza": 0.0835,
+  "prospettiva": 0.982,
+  "riempimento": 0.049
+ },
+ "Xeranthemum cylindraceum": {
+  "petali": 6,
+  "foglie": 0,
+  "grandezza": 0.117,
+  "prospettiva": 0.686,
+  "riempimento": 0.082
+ },
+ "Eupatorium cannabinum": {
+  "petali": 5,
+  "foglie": 3,
+  "grandezza": 0.1612,
+  "prospettiva": 0.659,
+  "riempimento": 0.13
+ }
+}
