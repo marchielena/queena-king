@@ -1,7 +1,7 @@
 # User flow
 
 1. Stanza buia con solo pc al desk e proiettore illuminato
-2. entra l'utente richiamato dell'illuminazione del pc
+2. entra l'utente richiamato dall'illuminazione del pc
 3. si siede e avviene la scansione del volto
    - specchio a mezzo busto
    - Blob tracking dei tratti
