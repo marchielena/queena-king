@@ -3,13 +3,13 @@
 body{background:#000;color:#8fd9d0;font:12px monospace;margin:16px}
 h2{margin:24px 0 8px;font-weight:normal;border-bottom:1px solid #234;padding-bottom:4px}
 .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
-figure{margin:0}img{width:100%;height:200px;object-fit:cover;display:block}
+figure{margin:0}img{width:100%;height:200px;object-fit:contain;display:block}
 figcaption{padding:3px 0;line-height:1.3}b{color:#fff}i{color:#789}
 </style><div id=r></div>
 <script>
 fetch('fiori.json').then(r=>r.json()).then(l=>{
   let gr='',h='',n=0;const solo=(new URLSearchParams(location.search).get('solo')||'').split(',').filter(Boolean).map(Number);
   l.forEach(f=>{n++;if(solo.length&&!solo.includes(n))return;if(f.gruppo!==gr){if(gr)h+='</div>';gr=f.gruppo;h+=`<h2>${gr}</h2><div class=g>`}
-  h+=`<figure><img loading=lazy src="${f.file}?v=${Date.now()}"><figcaption><b>${n}</b> ${f.specie}<br><i>${f.nomeComune||''}</i></figcaption></figure>`});
+  h+=`<figure><img loading=lazy style="background:#666" src="${f.file}?v=${Date.now()}"><figcaption><b>${n}</b> ${f.specie}<br><i>${f.nomeComune||''}</i></figcaption></figure>`});
   document.getElementById('r').innerHTML=h+'</div>'})
 </script>

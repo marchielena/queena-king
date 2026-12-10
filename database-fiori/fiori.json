@@ -3,1690 +3,1859 @@
     "specie": "Ophrys apifera",
     "nomeComune": "vesparia",
     "gruppo": "orchidee",
-    "file": "immagini/ophrys-apifera.jpg",
+    "file": "immagini/ophrys-apifera.png",
     "autore": "Tuxyso",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Ophrys_apifera_Bienen-Ragwurz_2014.jpg",
-    "titolo": "File:Ophrys apifera Bienen-Ragwurz 2014.jpg"
+    "titolo": "File:Ophrys apifera Bienen-Ragwurz 2014.jpg",
+    "originale": "originali/ophrys-apifera.jpg"
   },
   {
     "specie": "Ophrys sphegodes",
     "nomeComune": "ofride ragno",
     "gruppo": "orchidee",
-    "file": "immagini/ophrys-sphegodes.jpg",
+    "file": "immagini/ophrys-sphegodes.png",
     "autore": "Holger Krisp",
     "licenza": "CC BY 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Spinnen-Ragwurz_Ophrys_sphegodes_2.jpg",
-    "titolo": "File:Spinnen-Ragwurz Ophrys sphegodes 2.jpg"
+    "titolo": "File:Spinnen-Ragwurz Ophrys sphegodes 2.jpg",
+    "originale": "originali/ophrys-sphegodes.jpg"
   },
   {
     "specie": "Ophrys bertolonii",
     "nomeComune": "",
     "gruppo": "orchidee",
-    "file": "immagini/ophrys-bertolonii.jpg",
+    "file": "immagini/ophrys-bertolonii.png",
     "autore": "tato grasso",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Ophrys_bertolonii_Ficuzza_0103.JPG",
-    "titolo": "File:Ophrys bertolonii Ficuzza 0103.JPG"
+    "titolo": "File:Ophrys bertolonii Ficuzza 0103.JPG",
+    "originale": "originali/ophrys-bertolonii.jpg"
   },
   {
     "specie": "Ophrys fusca",
     "nomeComune": "",
     "gruppo": "orchidee",
-    "file": "immagini/ophrys-fusca.jpg",
+    "file": "immagini/ophrys-fusca.png",
     "autore": "Hans Hillewaert",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Ophrys_fusca_subsp._funerea_-_(flower_closeup).jpg",
-    "titolo": "File:Ophrys fusca subsp. funerea - (flower closeup).jpg"
+    "titolo": "File:Ophrys fusca subsp. funerea - (flower closeup).jpg",
+    "originale": "originali/ophrys-fusca.jpg"
   },
   {
     "specie": "Anacamptis morio",
     "nomeComune": "",
     "gruppo": "orchidee",
-    "file": "immagini/anacamptis-morio.jpg",
+    "file": "immagini/anacamptis-morio.png",
     "autore": "Didier Desouens",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Anacamptis_morio_hampe.jpg",
-    "titolo": "File:Anacamptis morio hampe.jpg"
+    "titolo": "File:Anacamptis morio hampe.jpg",
+    "originale": "originali/anacamptis-morio.jpg"
   },
   {
     "specie": "Anacamptis pyramidalis",
     "nomeComune": "orchidea piramidale",
     "gruppo": "orchidee",
-    "file": "immagini/anacamptis-pyramidalis.jpg",
+    "file": "immagini/anacamptis-pyramidalis.png",
     "autore": "Didier Descouens",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:(MHNT)_Anacamptis_pyramidalis_-_Inflorescence.jpg",
-    "titolo": "File:(MHNT) Anacamptis pyramidalis - Inflorescence.jpg"
+    "titolo": "File:(MHNT) Anacamptis pyramidalis - Inflorescence.jpg",
+    "originale": "originali/anacamptis-pyramidalis.jpg"
   },
   {
     "specie": "Anacamptis coriophora",
     "nomeComune": "",
     "gruppo": "orchidee",
-    "file": "immagini/anacamptis-coriophora.jpg",
+    "file": "immagini/anacamptis-coriophora.png",
     "autore": "Vahe Martirosyan from Glendale, CA, USA",
     "licenza": "CC BY 2.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Anacamptis_coriophora_(Orchis_coriophora),_Tsaghkadzor,_in_culture,_2012.06.22_(29067292560).jpg",
-    "titolo": "File:Anacamptis coriophora (Orchis coriophora), Tsaghkadzor, in culture, 2012.06.22 (29067292560).jpg"
+    "titolo": "File:Anacamptis coriophora (Orchis coriophora), Tsaghkadzor, in culture, 2012.06.22 (29067292560).jpg",
+    "originale": "originali/anacamptis-coriophora.jpg"
   },
   {
     "specie": "Orchis purpurea",
     "nomeComune": "",
     "gruppo": "orchidee",
-    "file": "immagini/orchis-purpurea.jpg",
+    "file": "immagini/orchis-purpurea.png",
     "autore": "Flocci Nivis",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:20210508_Orchis_purpurea_04.jpg",
-    "titolo": "File:20210508 Orchis purpurea 04.jpg"
+    "titolo": "File:20210508 Orchis purpurea 04.jpg",
+    "originale": "originali/orchis-purpurea.jpg"
   },
   {
     "specie": "Orchis simia",
     "nomeComune": "orchide omiciattolo",
     "gruppo": "orchidee",
-    "file": "immagini/orchis-simia.jpg",
+    "file": "immagini/orchis-simia.png",
     "autore": "Krzysztof Golik",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Inflorescence_of_Orchis_simia_12.jpg",
-    "titolo": "File:Inflorescence of Orchis simia 12.jpg"
+    "titolo": "File:Inflorescence of Orchis simia 12.jpg",
+    "originale": "originali/orchis-simia.jpg"
   },
   {
     "specie": "Orchis anthropophora",
     "nomeComune": "uomo impiccato",
     "gruppo": "orchidee",
-    "file": "immagini/orchis-anthropophora.jpg",
+    "file": "immagini/orchis-anthropophora.png",
     "autore": "Hans Hillewaert",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Aceras_anthropophora_(detail).jpg",
-    "titolo": "File:Aceras anthropophora (detail).jpg"
+    "titolo": "File:Aceras anthropophora (detail).jpg",
+    "originale": "originali/orchis-anthropophora.jpg"
   },
   {
     "specie": "Serapias vomeracea",
     "nomeComune": "",
     "gruppo": "orchidee",
-    "file": "immagini/serapias-vomeracea.jpg",
+    "file": "immagini/serapias-vomeracea.png",
     "autore": "Didier Descouens",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:(MHNT)_Serapias_vomeracea_-_Inflorescence.jpg",
-    "titolo": "File:(MHNT) Serapias vomeracea - Inflorescence.jpg"
+    "titolo": "File:(MHNT) Serapias vomeracea - Inflorescence.jpg",
+    "originale": "originali/serapias-vomeracea.jpg"
   },
   {
     "specie": "Himantoglossum adriaticum",
     "nomeComune": "",
     "gruppo": "orchidee",
-    "file": "immagini/himantoglossum-adriaticum.jpg",
+    "file": "immagini/himantoglossum-adriaticum.png",
     "autore": "Bouke ten Cate",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Adriatic_lizard_orchid_-_Himantoglossum_adriaticum_7.jpg",
-    "titolo": "File:Adriatic lizard orchid - Himantoglossum adriaticum 7.jpg"
+    "titolo": "File:Adriatic lizard orchid - Himantoglossum adriaticum 7.jpg",
+    "originale": "originali/himantoglossum-adriaticum.jpg"
   },
   {
     "specie": "Platanthera bifolia",
     "nomeComune": "",
     "gruppo": "orchidee",
-    "file": "immagini/platanthera-bifolia.jpg",
+    "file": "immagini/platanthera-bifolia.png",
     "autore": "Hans Hillewaert",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Platanthera_bifolia_(flower).jpg",
-    "titolo": "File:Platanthera bifolia (flower).jpg"
+    "titolo": "File:Platanthera bifolia (flower).jpg",
+    "originale": "originali/platanthera-bifolia.jpg"
   },
   {
     "specie": "Dactylorhiza maculata",
     "nomeComune": "",
     "gruppo": "orchidee",
-    "file": "immagini/dactylorhiza-maculata.jpg",
+    "file": "immagini/dactylorhiza-maculata.png",
     "autore": "Dominicus Johannes Bergsma",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Gevlekte_orchis_(Dactylorhiza_maculata)._Locatie._Nationaal_Park_Lauwersmeer_02.jpg",
-    "titolo": "File:Gevlekte orchis (Dactylorhiza maculata). Locatie. Nationaal Park Lauwersmeer 02.jpg"
+    "titolo": "File:Gevlekte orchis (Dactylorhiza maculata). Locatie. Nationaal Park Lauwersmeer 02.jpg",
+    "originale": "originali/dactylorhiza-maculata.jpg"
   },
   {
     "specie": "Cephalanthera longifolia",
     "nomeComune": "",
     "gruppo": "orchidee",
-    "file": "immagini/cephalanthera-longifolia.jpg",
+    "file": "immagini/cephalanthera-longifolia.png",
     "autore": "Bernd Haynold",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Cephalanthera_longifolia_plant100604.jpg",
-    "titolo": "File:Cephalanthera longifolia plant100604.jpg"
+    "titolo": "File:Cephalanthera longifolia plant100604.jpg",
+    "originale": "originali/cephalanthera-longifolia.jpg"
   },
   {
     "specie": "Cephalanthera rubra",
     "nomeComune": "",
     "gruppo": "orchidee",
-    "file": "immagini/cephalanthera-rubra.jpg",
+    "file": "immagini/cephalanthera-rubra.png",
     "autore": "Uoaei1",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Cephalanthera_rubra_Ulrichsberg_20240704.jpg",
-    "titolo": "File:Cephalanthera rubra Ulrichsberg 20240704.jpg"
+    "titolo": "File:Cephalanthera rubra Ulrichsberg 20240704.jpg",
+    "originale": "originali/cephalanthera-rubra.jpg"
   },
   {
     "specie": "Limodorum abortivum",
     "nomeComune": "",
     "gruppo": "orchidee",
-    "file": "immagini/limodorum-abortivum.jpg",
+    "file": "immagini/limodorum-abortivum.png",
     "autore": "Robert Flogaus-Faust",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Limodorum_abortivum_RF.jpg",
-    "titolo": "File:Limodorum abortivum RF.jpg"
+    "titolo": "File:Limodorum abortivum RF.jpg",
+    "originale": "originali/limodorum-abortivum.jpg"
   },
   {
     "specie": "Spiranthes spiralis",
     "nomeComune": "",
     "gruppo": "orchidee",
-    "file": "immagini/spiranthes-spiralis.jpg",
+    "file": "immagini/spiranthes-spiralis.png",
     "autore": "Didier Descouens",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Spiranthes_spiralis_MHNT_Fleurs.jpg",
-    "titolo": "File:Spiranthes spiralis MHNT Fleurs.jpg"
+    "titolo": "File:Spiranthes spiralis MHNT Fleurs.jpg",
+    "originale": "originali/spiranthes-spiralis.jpg"
   },
   {
     "specie": "Lilium bulbiferum",
     "nomeComune": "giglio di San Giovanni",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/lilium-bulbiferum.jpg",
+    "file": "immagini/lilium-bulbiferum.png",
     "autore": "Uoaei1",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Lilium_bulbiferum_var._bulbiferum_01.JPG",
-    "titolo": "File:Lilium bulbiferum var. bulbiferum 01.JPG"
+    "titolo": "File:Lilium bulbiferum var. bulbiferum 01.JPG",
+    "originale": "originali/lilium-bulbiferum.jpg"
   },
   {
     "specie": "Lilium candidum",
     "nomeComune": "giglio di Sant'Antonio",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/lilium-candidum.jpg",
+    "file": "immagini/lilium-candidum.png",
     "autore": "Zachi Evenor",
     "licenza": "CC BY 2.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:ShoshanTzachor-2-wiki-Zachi-Evenor.jpg",
-    "titolo": "File:ShoshanTzachor-2-wiki-Zachi-Evenor.jpg"
+    "titolo": "File:ShoshanTzachor-2-wiki-Zachi-Evenor.jpg",
+    "originale": "originali/lilium-candidum.jpg"
   },
   {
     "specie": "Lilium martagon",
     "nomeComune": "giglio martagone",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/lilium-martagon.jpg",
+    "file": "immagini/lilium-martagon.png",
     "autore": "böhringer friedrich",
     "licenza": "CC BY-SA 2.5",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:T%C3%BCrkenbund_Lilie,_Lilium_martagon_2.JPG",
-    "titolo": "File:Türkenbund Lilie, Lilium martagon 2.JPG"
+    "titolo": "File:Türkenbund Lilie, Lilium martagon 2.JPG",
+    "originale": "originali/lilium-martagon.jpg"
   },
   {
     "specie": "Iris florentina",
     "nomeComune": "",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/iris-florentina.jpg",
+    "file": "immagini/iris-florentina.png",
     "autore": "Valico69",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Iris_florentina_linn.jpg",
-    "titolo": "File:Iris florentina linn.jpg"
+    "titolo": "File:Iris florentina linn.jpg",
+    "originale": "originali/iris-florentina.jpg"
   },
   {
     "specie": "Iris germanica",
     "nomeComune": "",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/iris-germanica.jpg",
+    "file": "immagini/iris-germanica.png",
     "autore": "W. Bulach",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:00_1238_Deutsche_Schwertlilie_(Iris_%C3%97_germanica).jpg",
-    "titolo": "File:00 1238 Deutsche Schwertlilie (Iris × germanica).jpg"
+    "titolo": "File:00 1238 Deutsche Schwertlilie (Iris × germanica).jpg",
+    "originale": "originali/iris-germanica.jpg"
   },
   {
     "specie": "Gladiolus italicus",
     "nomeComune": "gladiolo dei campi",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/gladiolus-italicus.jpg",
-    "autore": "Roger Culos",
-    "licenza": "CC BY-SA 3.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Gladiolus_italicus_MHNT.BOT.2009.17.13.jpg",
-    "titolo": "File:Gladiolus italicus MHNT.BOT.2009.17.13.jpg"
+    "file": "immagini/gladiolus-italicus.png",
+    "autore": "Albarubescens",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Fiore_di_Gladiolus_italicus.jpg",
+    "titolo": "File:Fiore di Gladiolus italicus.jpg",
+    "originale": "originali/gladiolus-italicus.jpg"
   },
   {
     "specie": "Crocus vernus",
     "nomeComune": "",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/crocus-vernus.jpg",
+    "file": "immagini/crocus-vernus.png",
     "autore": "Smihael",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Crocus_vernus.jpg",
-    "titolo": "File:Crocus vernus.jpg"
+    "titolo": "File:Crocus vernus.jpg",
+    "originale": "originali/crocus-vernus.jpg"
   },
   {
     "specie": "Crocus biflorus",
     "nomeComune": "",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/crocus-biflorus.jpg",
+    "file": "immagini/crocus-biflorus.png",
     "autore": "Meneerke bloem",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Crocus_biflorus_RHu_2019.JPG",
-    "titolo": "File:Crocus biflorus RHu 2019.JPG"
+    "titolo": "File:Crocus biflorus RHu 2019.JPG",
+    "originale": "originali/crocus-biflorus.jpg"
   },
   {
     "specie": "Narcissus pseudonarcissus",
     "nomeComune": "narciso",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/narcissus-pseudonarcissus.jpg",
+    "file": "immagini/narcissus-pseudonarcissus.png",
     "autore": "Dominicus Johannes Bergsma.",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Trompetnarcis-trumpet-narcissus_16-03-2025_(d.j.b.).jpg_02.jpg",
-    "titolo": "File:Trompetnarcis-trumpet-narcissus 16-03-2025 (d.j.b.).jpg 02.jpg"
+    "titolo": "File:Trompetnarcis-trumpet-narcissus 16-03-2025 (d.j.b.).jpg 02.jpg",
+    "originale": "originali/narcissus-pseudonarcissus.jpg"
   },
   {
     "specie": "Narcissus tazetta",
     "nomeComune": "",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/narcissus-tazetta.jpg",
+    "file": "immagini/narcissus-tazetta.png",
     "autore": "Laitche",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Flower_of_Narcissus_tazetta_at_Nagai_Park,_January_2024_-_1393.jpg",
-    "titolo": "File:Flower of Narcissus tazetta at Nagai Park, January 2024 - 1393.jpg"
+    "titolo": "File:Flower of Narcissus tazetta at Nagai Park, January 2024 - 1393.jpg",
+    "originale": "originali/narcissus-tazetta.jpg"
   },
   {
     "specie": "Galanthus nivalis",
     "nomeComune": "bucaneve",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/galanthus-nivalis.jpg",
+    "file": "immagini/galanthus-nivalis.png",
     "autore": "André Karwath aka Aka",
     "licenza": "CC BY-SA 2.5",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Galanthus_nivalis_close-up_aka.jpg",
-    "titolo": "File:Galanthus nivalis close-up aka.jpg"
+    "titolo": "File:Galanthus nivalis close-up aka.jpg",
+    "originale": "originali/galanthus-nivalis.jpg"
   },
   {
     "specie": "Sternbergia lutea",
     "nomeComune": "",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/sternbergia-lutea.jpg",
+    "file": "immagini/sternbergia-lutea.png",
     "autore": "Neptuul",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Sternbergia_in_Greece.jpg",
-    "titolo": "File:Sternbergia in Greece.jpg"
+    "titolo": "File:Sternbergia in Greece.jpg",
+    "originale": "originali/sternbergia-lutea.jpg"
   },
   {
     "specie": "Colchicum autumnale",
     "nomeComune": "colchico",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/colchicum-autumnale.jpg",
+    "file": "immagini/colchicum-autumnale.png",
     "autore": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Colchicum_autumnale_Pilat.jpg",
-    "titolo": "File:Colchicum autumnale Pilat.jpg"
+    "titolo": "File:Colchicum autumnale Pilat.jpg",
+    "originale": "originali/colchicum-autumnale.jpg"
   },
   {
     "specie": "Allium roseum",
     "nomeComune": "",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/allium-roseum.jpg",
+    "file": "immagini/allium-roseum.png",
     "autore": "Hans Hillewaert",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Allium_roseum_(inflorescense).jpg",
-    "titolo": "File:Allium roseum (inflorescense).jpg"
+    "titolo": "File:Allium roseum (inflorescense).jpg",
+    "originale": "originali/allium-roseum.jpg"
   },
   {
     "specie": "Allium sphaerocephalon",
     "nomeComune": "",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/allium-sphaerocephalon.jpg",
+    "file": "immagini/allium-sphaerocephalon.png",
     "autore": "Dominicus Johannes Bergsma",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Gebarsten_bloemknop_van_een_Kogellook_(Allium_sphaerocephalon)_15-05-2022._(d.j.b)_02.jpg",
-    "titolo": "File:Gebarsten bloemknop van een Kogellook (Allium sphaerocephalon) 15-05-2022. (d.j.b) 02.jpg"
+    "titolo": "File:Gebarsten bloemknop van een Kogellook (Allium sphaerocephalon) 15-05-2022. (d.j.b) 02.jpg",
+    "originale": "originali/allium-sphaerocephalon.jpg"
   },
   {
     "specie": "Allium ursinum",
     "nomeComune": "",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/allium-ursinum.jpg",
+    "file": "immagini/allium-ursinum.png",
     "autore": "Agnes Monkelbaan",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Daslook._Allium_ursinum,_zwellende_bloemknop._18-04-2022_(actm.)_04.jpg",
-    "titolo": "File:Daslook. Allium ursinum, zwellende bloemknop. 18-04-2022 (actm.) 04.jpg"
+    "titolo": "File:Daslook. Allium ursinum, zwellende bloemknop. 18-04-2022 (actm.) 04.jpg",
+    "originale": "originali/allium-ursinum.jpg"
   },
   {
     "specie": "Muscari comosum",
     "nomeComune": "cipollaccio col ciuffo",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/muscari-comosum.jpg",
+    "file": "immagini/muscari-comosum.png",
     "autore": "Hans Hillewaert",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Muscari_comosum_(flowers).jpg",
-    "titolo": "File:Muscari comosum (flowers).jpg"
+    "titolo": "File:Muscari comosum (flowers).jpg",
+    "originale": "originali/muscari-comosum.jpg"
   },
   {
     "specie": "Muscari neglectum",
     "nomeComune": "giacinto dal pennacchio",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/muscari-neglectum.jpg",
+    "file": "immagini/muscari-neglectum.png",
     "autore": "Rorolinus",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Flower_of_Muscari_neglectum.JPG",
-    "titolo": "File:Flower of Muscari neglectum.JPG"
+    "titolo": "File:Flower of Muscari neglectum.JPG",
+    "originale": "originali/muscari-neglectum.jpg"
   },
   {
     "specie": "Scilla bifolia",
     "nomeComune": "",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/scilla-bifolia.jpg",
+    "file": "immagini/scilla-bifolia.png",
     "autore": "Florian Grossir",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Scille_%C3%A0_deux_feuilles_(massif_des_Vosges).JPG",
-    "titolo": "File:Scille à deux feuilles (massif des Vosges).JPG"
+    "titolo": "File:Scille à deux feuilles (massif des Vosges).JPG",
+    "originale": "originali/scilla-bifolia.jpg"
   },
   {
     "specie": "Hemerocallis fulva",
     "nomeComune": "giglio di un giorno",
     "gruppo": "Bulbose e gigli",
-    "file": "immagini/hemerocallis-fulva.jpg",
+    "file": "immagini/hemerocallis-fulva.png",
     "autore": "George Chernilevsky",
     "licenza": "Public domain",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Hemerocallis_fulva_2018_G1.jpg",
-    "titolo": "File:Hemerocallis fulva 2018 G1.jpg"
+    "titolo": "File:Hemerocallis fulva 2018 G1.jpg",
+    "originale": "originali/hemerocallis-fulva.jpg"
   },
   {
     "specie": "Anemone coronaria",
     "nomeComune": "",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/anemone-coronaria.jpg",
+    "file": "immagini/anemone-coronaria.png",
     "autore": "Ermell",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Anemone_coronaria_focus_stack-20220320-RM-144602.jpg",
-    "titolo": "File:Anemone coronaria focus stack-20220320-RM-144602.jpg"
+    "titolo": "File:Anemone coronaria focus stack-20220320-RM-144602.jpg",
+    "originale": "originali/anemone-coronaria.jpg"
   },
   {
     "specie": "Anemone hortensis",
     "nomeComune": "",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/anemone-hortensis.jpg",
+    "file": "immagini/anemone-hortensis.png",
     "autore": "JLPC",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Anemone_rose_FR_2013.jpg",
-    "titolo": "File:Anemone rose FR 2013.jpg"
+    "titolo": "File:Anemone rose FR 2013.jpg",
+    "originale": "originali/anemone-hortensis.jpg"
   },
   {
     "specie": "Hepatica nobilis",
     "nomeComune": "erba trinità",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/hepatica-nobilis.jpg",
+    "file": "immagini/hepatica-nobilis.png",
     "autore": "Ivar Leidus",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Hepatica_nobilis_flowers_-_blue_and_pink_-_Keila.jpg",
-    "titolo": "File:Hepatica nobilis flowers - blue and pink - Keila.jpg"
+    "titolo": "File:Hepatica nobilis flowers - blue and pink - Keila.jpg",
+    "originale": "originali/hepatica-nobilis.jpg"
   },
   {
     "specie": "Adonis annua",
     "nomeComune": "",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/adonis-annua.jpg",
+    "file": "immagini/adonis-annua.png",
     "autore": "",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Adonis_annua_flor.jpg",
-    "titolo": "File:Adonis annua flor.jpg"
+    "titolo": "File:Adonis annua flor.jpg",
+    "originale": "originali/adonis-annua.jpg"
   },
   {
     "specie": "Helleborus viridis",
     "nomeComune": "",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/helleborus-viridis.jpg",
+    "file": "immagini/helleborus-viridis.png",
     "autore": "Krzysztof Golik",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Helleborus_viridis_in_La_Jaysinia_(2).jpg",
-    "titolo": "File:Helleborus viridis in La Jaysinia (2).jpg"
+    "titolo": "File:Helleborus viridis in La Jaysinia (2).jpg",
+    "originale": "originali/helleborus-viridis.jpg"
   },
   {
     "specie": "Helleborus foetidus",
     "nomeComune": "elleboro",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/helleborus-foetidus.jpg",
+    "file": "immagini/helleborus-foetidus.png",
     "autore": "Robert Flogaus-Faust",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Helleborus_foetidus_RF.jpg",
-    "titolo": "File:Helleborus foetidus RF.jpg"
+    "titolo": "File:Helleborus foetidus RF.jpg",
+    "originale": "originali/helleborus-foetidus.jpg"
   },
   {
     "specie": "Eranthis hyemalis",
     "nomeComune": "",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/eranthis-hyemalis.jpg",
+    "file": "immagini/eranthis-hyemalis.png",
     "autore": "Dominicus Johannes Bergsma",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Bloemknoppen_van_Winterakonieten_(Eranthis_hyemalis)_in_smeltende_sneeuw_16-02-2021._(d.j.b).jpg",
-    "titolo": "File:Bloemknoppen van Winterakonieten (Eranthis hyemalis) in smeltende sneeuw 16-02-2021. (d.j.b).jpg"
+    "titolo": "File:Bloemknoppen van Winterakonieten (Eranthis hyemalis) in smeltende sneeuw 16-02-2021. (d.j.b).jpg",
+    "originale": "originali/eranthis-hyemalis.jpg"
   },
   {
     "specie": "Nigella damascena",
     "nomeComune": "damigella",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/nigella-damascena.jpg",
+    "file": "immagini/nigella-damascena.png",
     "autore": "Ermell",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Jungfer_im_Gr%C3%BCnen_(Nigella_damascena)_Samenkapseln-20220613-RM-175240.jpg",
-    "titolo": "File:Jungfer im Grünen (Nigella damascena) Samenkapseln-20220613-RM-175240.jpg"
+    "titolo": "File:Jungfer im Grünen (Nigella damascena) Samenkapseln-20220613-RM-175240.jpg",
+    "originale": "originali/nigella-damascena.jpg"
   },
   {
     "specie": "Clematis vitalba",
     "nomeComune": "",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/clematis-vitalba.jpg",
-    "autore": "Roger Culos",
-    "licenza": "CC BY-SA 3.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Clematis_vitalba_MHNT.BOT.2006.70.1.jpg",
-    "titolo": "File:Clematis vitalba MHNT.BOT.2006.70.1.jpg"
+    "file": "immagini/clematis-vitalba.png",
+    "autore": "AnRo0002",
+    "licenza": "CC0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:20140701Clematis_vitalba.jpg",
+    "titolo": "File:20140701Clematis vitalba.jpg",
+    "originale": "originali/clematis-vitalba.jpg"
   },
   {
     "specie": "Clematis flammula",
     "nomeComune": "",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/clematis-flammula.jpg",
-    "autore": "Roger Culos",
-    "licenza": "CC BY-SA 3.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Clematis_flammula_MHNT.BOT.2008.1.7.jpg",
-    "titolo": "File:Clematis flammula MHNT.BOT.2008.1.7.jpg"
+    "file": "immagini/clematis-flammula.png",
+    "autore": "Krzysztof Ziarnek, Kenraiz",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Clematis_flammula_kz06.jpg",
+    "titolo": "File:Clematis flammula kz06.jpg",
+    "originale": "originali/clematis-flammula.jpg"
   },
   {
     "specie": "Clematis viticella",
     "nomeComune": "",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/clematis-viticella.jpg",
+    "file": "immagini/clematis-viticella.png",
     "autore": "Argo Navis",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Clematis_viticella_20230528_01.jpg",
-    "titolo": "File:Clematis viticella 20230528 01.jpg"
+    "titolo": "File:Clematis viticella 20230528 01.jpg",
+    "originale": "originali/clematis-viticella.jpg"
   },
   {
     "specie": "Consolida regalis",
     "nomeComune": "speronella",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/consolida-regalis.jpg",
-    "autore": "Roger Culos",
-    "licenza": "CC BY-SA 3.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Consolida_regalis_MHNT.BOT.2009.17.5.jpg",
-    "titolo": "File:Consolida regalis MHNT.BOT.2009.17.5.jpg"
+    "file": "immagini/consolida-regalis.png",
+    "autore": "Picture taken by BerndH",
+    "licenza": "CC BY-SA 2.5",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Consolida_regalis_030705.jpg",
+    "titolo": "File:Consolida regalis 030705.jpg",
+    "originale": "originali/consolida-regalis.jpg"
   },
   {
     "specie": "Ranunculus bulbosus",
     "nomeComune": "",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/ranunculus-bulbosus.jpg",
+    "file": "immagini/ranunculus-bulbosus.png",
     "autore": "H. Zell",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Ranunculus_bulbosus_004.JPG",
-    "titolo": "File:Ranunculus bulbosus 004.JPG"
+    "titolo": "File:Ranunculus bulbosus 004.JPG",
+    "originale": "originali/ranunculus-bulbosus.jpg"
   },
   {
     "specie": "Ranunculus ficaria",
     "nomeComune": "ranuncolo favagello",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/ranunculus-ficaria.jpg",
+    "file": "immagini/ranunculus-ficaria.png",
     "autore": "Robert Flogaus-Faust",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Ficaria_verna_2_RF.jpg",
-    "titolo": "File:Ficaria verna 2 RF.jpg"
+    "titolo": "File:Ficaria verna 2 RF.jpg",
+    "originale": "originali/ranunculus-ficaria.jpg"
   },
   {
     "specie": "Ranunculus repens",
     "nomeComune": "",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/ranunculus-repens.jpg",
+    "file": "immagini/ranunculus-repens.png",
     "autore": "Gzen92",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Renoncule_rampante_(Ranunculus_repens).jpg",
-    "titolo": "File:Renoncule rampante (Ranunculus repens).jpg"
+    "titolo": "File:Renoncule rampante (Ranunculus repens).jpg",
+    "originale": "originali/ranunculus-repens.jpg"
   },
   {
     "specie": "Papaver rhoeas",
     "nomeComune": "papavero",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/papaver-rhoeas.jpg",
+    "file": "immagini/papaver-rhoeas.png",
     "autore": "Robert Flogaus-Faust",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_RF.jpg",
-    "titolo": "File:Papaver rhoeas RF.jpg"
+    "titolo": "File:Papaver rhoeas RF.jpg",
+    "originale": "originali/papaver-rhoeas.jpg"
   },
   {
     "specie": "Papaver dubium",
     "nomeComune": "",
     "gruppo": "Anemoni, ranuncoli e simili",
-    "file": "immagini/papaver-dubium.jpg",
+    "file": "immagini/papaver-dubium.png",
     "autore": "For use outside of Wikimedia projects, you have to credit also with hyperlink. For other licenses or terms of use contact me.",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Papaver_dubium_a.jpg",
-    "titolo": "File:Papaver dubium a.jpg"
+    "titolo": "File:Papaver dubium a.jpg",
+    "originale": "originali/papaver-dubium.jpg"
   },
   {
     "specie": "Viola odorata",
     "nomeComune": "viola mammola",
     "gruppo": "Viole, primule, ciclamini",
-    "file": "immagini/viola-odorata.jpg",
+    "file": "immagini/viola-odorata.png",
     "autore": "Uoaei1",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Viola_odorata_20210226.jpg",
-    "titolo": "File:Viola odorata 20210226.jpg"
+    "titolo": "File:Viola odorata 20210226.jpg",
+    "originale": "originali/viola-odorata.jpg"
   },
   {
     "specie": "Viola tricolor",
     "nomeComune": "viola del pensiero",
     "gruppo": "Viole, primule, ciclamini",
-    "file": "immagini/viola-tricolor.jpg",
+    "file": "immagini/viola-tricolor.png",
     "autore": "Jörg Hempel",
     "licenza": "CC BY-SA 2.0 de",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Viola_tricolor_LC0041.jpg",
-    "titolo": "File:Viola tricolor LC0041.jpg"
+    "titolo": "File:Viola tricolor LC0041.jpg",
+    "originale": "originali/viola-tricolor.jpg"
   },
   {
     "specie": "Viola alba",
     "nomeComune": "",
     "gruppo": "Viole, primule, ciclamini",
-    "file": "immagini/viola-alba.jpg",
-    "autore": "Original uploader was Bourrel at fr.wikipedia",
-    "licenza": "CC BY-SA 3.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Viola_alba_(Guy_Bourrel).jpg",
-    "titolo": "File:Viola alba (Guy Bourrel).jpg"
+    "file": "immagini/viola-alba.png",
+    "autore": "Boris Gaberšček",
+    "licenza": "CC BY 2.5 si",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Viola_alba_ssp._alba_PID1937-1.jpg",
+    "titolo": "File:Viola alba ssp. alba PID1937-1.jpg",
+    "originale": "originali/viola-alba.jpg"
   },
   {
     "specie": "Viola reichenbachiana",
     "nomeComune": "",
     "gruppo": "Viole, primule, ciclamini",
-    "file": "immagini/viola-reichenbachiana.jpg",
+    "file": "immagini/viola-reichenbachiana.png",
     "autore": "Jörg Hempel",
     "licenza": "CC BY-SA 2.0 de",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Viola_reichenbachiana_LC0128.jpg",
-    "titolo": "File:Viola reichenbachiana LC0128.jpg"
+    "titolo": "File:Viola reichenbachiana LC0128.jpg",
+    "originale": "originali/viola-reichenbachiana.jpg"
   },
   {
     "specie": "Cyclamen hederifolium",
     "nomeComune": "",
     "gruppo": "Viole, primule, ciclamini",
-    "file": "immagini/cyclamen-hederifolium.jpg",
+    "file": "immagini/cyclamen-hederifolium.png",
     "autore": "Dominicus Johannes Bergsma",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Cyclamen_hederifolium_05-08-2020_(d.j.b.)_01.jpg",
-    "titolo": "File:Cyclamen hederifolium 05-08-2020 (d.j.b.) 01.jpg"
+    "titolo": "File:Cyclamen hederifolium 05-08-2020 (d.j.b.) 01.jpg",
+    "originale": "originali/cyclamen-hederifolium.jpg"
   },
   {
     "specie": "Cyclamen repandum",
     "nomeComune": "ciclamino",
     "gruppo": "Viole, primule, ciclamini",
-    "file": "immagini/cyclamen-repandum.jpg",
+    "file": "immagini/cyclamen-repandum.png",
     "autore": "User:Tigerente",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Cyclamen_repandum.jpg",
-    "titolo": "File:Cyclamen repandum.jpg"
+    "titolo": "File:Cyclamen repandum.jpg",
+    "originale": "originali/cyclamen-repandum.jpg"
   },
   {
     "specie": "Primula vulgaris",
     "nomeComune": "primula",
     "gruppo": "Viole, primule, ciclamini",
-    "file": "immagini/primula-vulgaris.jpg",
+    "file": "immagini/primula-vulgaris.png",
     "autore": "Another one of my pictures:\n\n\n\nThis photograph was taken by Medium69 (William Crochot) and released under the license stated below. You are free to use it for any purpose as long as you credit the author (William Crochot), the Source (Wikimedia Commons) and the license (CC-BY-SA 4.0) in close relation to the image.\n\n\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source RAW. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Primula_vulgaris_%27rubra%27_(Primev%C3%A8re_rouge)_-_15.jpg",
-    "titolo": "File:Primula vulgaris 'rubra' (Primevère rouge) - 15.jpg"
+    "titolo": "File:Primula vulgaris 'rubra' (Primevère rouge) - 15.jpg",
+    "originale": "originali/primula-vulgaris.jpg"
   },
   {
     "specie": "Anagallis arvensis",
     "nomeComune": "centocchio",
     "gruppo": "Viole, primule, ciclamini",
-    "file": "immagini/anagallis-arvensis.jpg",
+    "file": "immagini/anagallis-arvensis.png",
     "autore": "Cbaile19",
     "licenza": "CC0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Anagallis_arvensis,_202306-30,_South_Side,_01.jpg",
-    "titolo": "File:Anagallis arvensis, 202306-30, South Side, 01.jpg"
+    "titolo": "File:Anagallis arvensis, 202306-30, South Side, 01.jpg",
+    "originale": "originali/anagallis-arvensis.jpg"
   },
   {
     "specie": "Campanula persicifolia",
     "nomeComune": "",
     "gruppo": "Campanule e gentiane",
-    "file": "immagini/campanula-persicifolia.jpg",
+    "file": "immagini/campanula-persicifolia.png",
     "autore": "Salicyna",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Campanula_persicifolia_2015-06-20_3402.JPG",
-    "titolo": "File:Campanula persicifolia 2015-06-20 3402.JPG"
+    "titolo": "File:Campanula persicifolia 2015-06-20 3402.JPG",
+    "originale": "originali/campanula-persicifolia.jpg"
   },
   {
     "specie": "Campanula trachelium",
     "nomeComune": "",
     "gruppo": "Campanule e gentiane",
-    "file": "immagini/campanula-trachelium.jpg",
+    "file": "immagini/campanula-trachelium.png",
     "autore": "SKas",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Campanula_trachelium_in_Sochi.jpg",
-    "titolo": "File:Campanula trachelium in Sochi.jpg"
+    "titolo": "File:Campanula trachelium in Sochi.jpg",
+    "originale": "originali/campanula-trachelium.jpg"
   },
   {
     "specie": "Campanula glomerata",
     "nomeComune": "",
     "gruppo": "Campanule e gentiane",
-    "file": "immagini/campanula-glomerata.jpg",
+    "file": "immagini/campanula-glomerata.png",
     "autore": "Robert Flogaus-Faust",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Campanula_glomerata_RF.jpg",
-    "titolo": "File:Campanula glomerata RF.jpg"
+    "titolo": "File:Campanula glomerata RF.jpg",
+    "originale": "originali/campanula-glomerata.jpg"
   },
   {
     "specie": "Campanula portenschlagiana",
     "nomeComune": "",
     "gruppo": "Campanule e gentiane",
-    "file": "immagini/campanula-portenschlagiana.jpg",
+    "file": "immagini/campanula-portenschlagiana.png",
     "autore": "Ermell",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Dalmatiner_Polster-Glockenblume_(Campanula_portenschlagiana)_Bl%C3%BCte_Focus_stack-20220528-RM-174230.jpg",
-    "titolo": "File:Dalmatiner Polster-Glockenblume (Campanula portenschlagiana) Blüte Focus stack-20220528-RM-174230.jpg"
+    "titolo": "File:Dalmatiner Polster-Glockenblume (Campanula portenschlagiana) Blüte Focus stack-20220528-RM-174230.jpg",
+    "originale": "originali/campanula-portenschlagiana.jpg"
   },
   {
     "specie": "Legousia speculum-veneris",
     "nomeComune": "specchio di Venere",
     "gruppo": "Campanule e gentiane",
-    "file": "immagini/legousia-speculum-veneris.jpg",
+    "file": "immagini/legousia-speculum-veneris.png",
     "autore": "Fornax at German Wikipedia. Uploader to Commons is Körnerbrötchen.",
     "licenza": "Public domain",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Legousia_speculum-veneris1_eF.jpg",
-    "titolo": "File:Legousia speculum-veneris1 eF.jpg"
+    "titolo": "File:Legousia speculum-veneris1 eF.jpg",
+    "originale": "originali/legousia-speculum-veneris.jpg"
   },
   {
     "specie": "Centaurium erythraea",
     "nomeComune": "centaurea minore",
     "gruppo": "Campanule e gentiane",
-    "file": "immagini/centaurium-erythraea.jpg",
+    "file": "immagini/centaurium-erythraea.png",
     "autore": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Centaurium_erythraea_6238.jpg",
-    "titolo": "File:Centaurium erythraea 6238.jpg"
+    "titolo": "File:Centaurium erythraea 6238.jpg",
+    "originale": "originali/centaurium-erythraea.jpg"
   },
   {
     "specie": "Blackstonia perfoliata",
     "nomeComune": "centauro giallo",
     "gruppo": "Campanule e gentiane",
-    "file": "immagini/blackstonia-perfoliata.jpg",
+    "file": "immagini/blackstonia-perfoliata.png",
     "autore": "Didier Descouens",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Blackstonia_perfoliata_MHNT.BOT.2005.0.961.jpg",
-    "titolo": "File:Blackstonia perfoliata MHNT.BOT.2005.0.961.jpg"
+    "titolo": "File:Blackstonia perfoliata MHNT.BOT.2005.0.961.jpg",
+    "originale": "originali/blackstonia-perfoliata.jpg"
   },
   {
     "specie": "Geranium sanguineum",
     "nomeComune": "",
     "gruppo": "Geranii, cisti, lini, ipericio",
-    "file": "immagini/geranium-sanguineum.jpg",
+    "file": "immagini/geranium-sanguineum.png",
     "autore": "Agnes Monkelbaan",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Geranium_sanguineum,_27-06-2024._(actm.).jpg",
-    "titolo": "File:Geranium sanguineum, 27-06-2024. (actm.).jpg"
+    "titolo": "File:Geranium sanguineum, 27-06-2024. (actm.).jpg",
+    "originale": "originali/geranium-sanguineum.jpg"
   },
   {
     "specie": "Geranium robertianum",
     "nomeComune": "",
     "gruppo": "Geranii, cisti, lini, ipericio",
-    "file": "immagini/geranium-robertianum.jpg",
+    "file": "immagini/geranium-robertianum.png",
     "autore": "Didier Descouens",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:(MHNT)_Geranium_robertianum_-_buds.jpg",
-    "titolo": "File:(MHNT) Geranium robertianum - buds.jpg"
+    "titolo": "File:(MHNT) Geranium robertianum - buds.jpg",
+    "originale": "originali/geranium-robertianum.jpg"
   },
   {
     "specie": "Geranium pyrenaicum",
     "nomeComune": "",
     "gruppo": "Geranii, cisti, lini, ipericio",
-    "file": "immagini/geranium-pyrenaicum.jpg",
+    "file": "immagini/geranium-pyrenaicum.png",
     "autore": "Robert Flogaus-Faust",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Geranium_pyrenaicum_4_RF.jpg",
-    "titolo": "File:Geranium pyrenaicum 4 RF.jpg"
+    "titolo": "File:Geranium pyrenaicum 4 RF.jpg",
+    "originale": "originali/geranium-pyrenaicum.jpg"
   },
   {
     "specie": "Erodium cicutarium",
     "nomeComune": "",
     "gruppo": "Geranii, cisti, lini, ipericio",
-    "file": "immagini/erodium-cicutarium.jpg",
-    "autore": "Didier Descouens",
+    "file": "immagini/erodium-cicutarium.png",
+    "autore": "Ivar Leidus",
     "licenza": "CC BY-SA 4.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Erodium_cicutarium_MHNT.jpg",
-    "titolo": "File:Erodium cicutarium MHNT.jpg"
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Erodium_cicutarium_flowers_-_Keila.jpg",
+    "titolo": "File:Erodium cicutarium flowers - Keila.jpg",
+    "originale": "originali/erodium-cicutarium.jpg"
   },
   {
     "specie": "Cistus creticus",
     "nomeComune": "cisto rosa",
     "gruppo": "Geranii, cisti, lini, ipericio",
-    "file": "immagini/cistus-creticus.jpg",
+    "file": "immagini/cistus-creticus.png",
     "autore": "Hanay",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Cistus_creticus_at_Nesher,_Park_Nesher,_Wadi_Katia.jpg",
-    "titolo": "File:Cistus creticus at Nesher, Park Nesher, Wadi Katia.jpg"
+    "titolo": "File:Cistus creticus at Nesher, Park Nesher, Wadi Katia.jpg",
+    "originale": "originali/cistus-creticus.jpg"
   },
   {
     "specie": "Helianthemum nummularium",
     "nomeComune": "eliantemo",
     "gruppo": "Geranii, cisti, lini, ipericio",
-    "file": "immagini/helianthemum-nummularium.jpg",
+    "file": "immagini/helianthemum-nummularium.png",
     "autore": "Daniel Ballmer",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Helianthemum_nummularium_Bl%C3%BCten.jpg",
-    "titolo": "File:Helianthemum nummularium Blüten.jpg"
+    "titolo": "File:Helianthemum nummularium Blüten.jpg",
+    "originale": "originali/helianthemum-nummularium.jpg"
   },
   {
     "specie": "Linum tenuifolium",
     "nomeComune": "",
     "gruppo": "Geranii, cisti, lini, ipericio",
-    "file": "immagini/linum-tenuifolium.jpg",
+    "file": "immagini/linum-tenuifolium.png",
     "autore": "Robert Flogaus-Faust",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Linum_tenuifolium_RF.jpg",
-    "titolo": "File:Linum tenuifolium RF.jpg"
+    "titolo": "File:Linum tenuifolium RF.jpg",
+    "originale": "originali/linum-tenuifolium.jpg"
   },
   {
     "specie": "Linum bienne",
     "nomeComune": "",
     "gruppo": "Geranii, cisti, lini, ipericio",
-    "file": "immagini/linum-bienne.jpg",
+    "file": "immagini/linum-bienne.png",
     "autore": "Alvesgaspar",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Flower_March_2008-13_edit.jpg",
-    "titolo": "File:Flower March 2008-13 edit.jpg"
+    "titolo": "File:Flower March 2008-13 edit.jpg",
+    "originale": "originali/linum-bienne.jpg"
   },
   {
     "specie": "Hypericum perforatum",
     "nomeComune": "iperico",
     "gruppo": "Geranii, cisti, lini, ipericio",
-    "file": "immagini/hypericum-perforatum.jpg",
+    "file": "immagini/hypericum-perforatum.png",
     "autore": "Didier Descouens",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:(MHNT)_Hypericum_perforatum_flower_and_buttons.jpg",
-    "titolo": "File:(MHNT) Hypericum perforatum flower and buttons.jpg"
+    "titolo": "File:(MHNT) Hypericum perforatum flower and buttons.jpg",
+    "originale": "originali/hypericum-perforatum.jpg"
   },
   {
     "specie": "Malva sylvestris",
     "nomeComune": "malva",
     "gruppo": "Geranii, cisti, lini, ipericio",
-    "file": "immagini/malva-sylvestris.jpg",
+    "file": "immagini/malva-sylvestris.png",
     "autore": "Alvesgaspar",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Mallow_January_2008-1.jpg",
-    "titolo": "File:Mallow January 2008-1.jpg"
+    "titolo": "File:Mallow January 2008-1.jpg",
+    "originale": "originali/malva-sylvestris.jpg"
   },
   {
     "specie": "Alcea rosea",
     "nomeComune": "malvarosa",
     "gruppo": "Geranii, cisti, lini, ipericio",
-    "file": "immagini/alcea-rosea.jpg",
+    "file": "immagini/alcea-rosea.png",
     "autore": "George Chernilevsky",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Alcea_rosea_2025_G1.jpg",
-    "titolo": "File:Alcea rosea 2025 G1.jpg"
+    "titolo": "File:Alcea rosea 2025 G1.jpg",
+    "originale": "originali/alcea-rosea.jpg"
   },
   {
     "specie": "Oenothera biennis",
     "nomeComune": "enagra",
     "gruppo": "Geranii, cisti, lini, ipericio",
-    "file": "immagini/oenothera-biennis.jpg",
+    "file": "immagini/oenothera-biennis.png",
     "autore": "Christian Ferrer",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Oenothera_biennis,_Vic-la-Gardiole_01.jpg",
-    "titolo": "File:Oenothera biennis, Vic-la-Gardiole 01.jpg"
+    "titolo": "File:Oenothera biennis, Vic-la-Gardiole 01.jpg",
+    "originale": "originali/oenothera-biennis.jpg"
   },
   {
     "specie": "Epilobium hirsutum",
     "nomeComune": "",
     "gruppo": "Geranii, cisti, lini, ipericio",
-    "file": "immagini/epilobium-hirsutum.jpg",
+    "file": "immagini/epilobium-hirsutum.png",
     "autore": "Kieran Roy Powell",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Epilobium_hirsutum_Lincolnshire_2026_Flower.jpg",
-    "titolo": "File:Epilobium hirsutum Lincolnshire 2026 Flower.jpg"
+    "titolo": "File:Epilobium hirsutum Lincolnshire 2026 Flower.jpg",
+    "originale": "originali/epilobium-hirsutum.jpg"
   },
   {
     "specie": "Rosa canina",
     "nomeComune": "rosa canina",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/rosa-canina.jpg",
+    "file": "immagini/rosa-canina.png",
     "autore": "Ermell",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Rosa_canina_focus_stacked-20220522-RM-123334.jpg",
-    "titolo": "File:Rosa canina focus stacked-20220522-RM-123334.jpg"
+    "titolo": "File:Rosa canina focus stacked-20220522-RM-123334.jpg",
+    "originale": "originali/rosa-canina.jpg"
   },
   {
     "specie": "Rosa gallica",
     "nomeComune": "",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/rosa-gallica.jpg",
+    "file": "immagini/rosa-gallica.png",
     "autore": "",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Wild_Rosa_gallica_Romania.jpg",
-    "titolo": "File:Wild Rosa gallica Romania.jpg"
+    "titolo": "File:Wild Rosa gallica Romania.jpg",
+    "originale": "originali/rosa-gallica.jpg"
   },
   {
     "specie": "Rosa sempervirens",
     "nomeComune": "",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/rosa-sempervirens.jpg",
+    "file": "immagini/rosa-sempervirens.png",
     "autore": "H Brisse (upload by Abalg)",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Rosa_sempervirens_02062003_2.JPG",
-    "titolo": "File:Rosa sempervirens 02062003 2.JPG"
+    "titolo": "File:Rosa sempervirens 02062003 2.JPG",
+    "originale": "originali/rosa-sempervirens.jpg"
   },
   {
     "specie": "Rosa arvensis",
     "nomeComune": "",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/rosa-arvensis.jpg",
+    "file": "immagini/rosa-arvensis.png",
     "autore": "",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Rosa_arvensis,_flower.jpg",
-    "titolo": "File:Rosa arvensis, flower.jpg"
+    "titolo": "File:Rosa arvensis, flower.jpg",
+    "originale": "originali/rosa-arvensis.jpg"
   },
   {
     "specie": "Potentilla recta",
     "nomeComune": "",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/potentilla-recta.jpg",
+    "file": "immagini/potentilla-recta.png",
     "autore": "Argo Navis",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Potentilla_recta,_Nutjak_fortress,_Croatia_20230604_03.jpg",
-    "titolo": "File:Potentilla recta, Nutjak fortress, Croatia 20230604 03.jpg"
+    "titolo": "File:Potentilla recta, Nutjak fortress, Croatia 20230604 03.jpg",
+    "originale": "originali/potentilla-recta.jpg"
   },
   {
     "specie": "Potentilla reptans",
     "nomeComune": "",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/potentilla-reptans.jpg",
+    "file": "immagini/potentilla-reptans.png",
     "autore": "Krzysztof Ziarnek, Kenraiz",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Potentilla_reptans_kz11.jpg",
-    "titolo": "File:Potentilla reptans kz11.jpg"
+    "titolo": "File:Potentilla reptans kz11.jpg",
+    "originale": "originali/potentilla-reptans.jpg"
   },
   {
     "specie": "Filipendula vulgaris",
     "nomeComune": "olmaria minore",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/filipendula-vulgaris.jpg",
+    "file": "immagini/filipendula-vulgaris.png",
     "autore": "Ivar Leidus",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Filipendula_vulgaris_-_inflorescence_-_Kulna.jpg",
-    "titolo": "File:Filipendula vulgaris - inflorescence - Kulna.jpg"
+    "titolo": "File:Filipendula vulgaris - inflorescence - Kulna.jpg",
+    "originale": "originali/filipendula-vulgaris.jpg"
   },
   {
     "specie": "Prunus spinosa",
     "nomeComune": "prugnolo",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/prunus-spinosa.jpg",
+    "file": "immagini/prunus-spinosa.png",
     "autore": "Krzysztof Ziarnek, Kenraiz",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Prunus_spinosa_kz11.jpg",
-    "titolo": "File:Prunus spinosa kz11.jpg"
+    "titolo": "File:Prunus spinosa kz11.jpg",
+    "originale": "originali/prunus-spinosa.jpg"
   },
   {
     "specie": "Prunus dulcis",
     "nomeComune": "mandorlo",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/prunus-dulcis.jpg",
+    "file": "immagini/prunus-dulcis.png",
     "autore": "Ivar Leidus",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg",
-    "titolo": "File:Almonds - in shell, shell cracked open, shelled, blanched.jpg"
+    "titolo": "File:Almonds - in shell, shell cracked open, shelled, blanched.jpg",
+    "originale": "originali/prunus-dulcis.jpg"
   },
   {
     "specie": "Cercis siliquastrum",
     "nomeComune": "albero di Giuda",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/cercis-siliquastrum.jpg",
+    "file": "immagini/cercis-siliquastrum.png",
     "autore": "Didier Descouens",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_MHNT.jpg",
-    "titolo": "File:Cercis siliquastrum MHNT.jpg"
+    "titolo": "File:Cercis siliquastrum MHNT.jpg",
+    "originale": "originali/cercis-siliquastrum.jpg"
   },
   {
     "specie": "Laburnum anagyroides",
     "nomeComune": "maggiociondolo",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/laburnum-anagyroides.jpg",
+    "file": "immagini/laburnum-anagyroides.png",
     "autore": "Dominicus Johannes Bergsma",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Zaadpeulen_van_goudenregen_(Laburnum_anagyroides),_31-08-2024._(d.j.b).jpg",
-    "titolo": "File:Zaadpeulen van goudenregen (Laburnum anagyroides), 31-08-2024. (d.j.b).jpg"
+    "titolo": "File:Zaadpeulen van goudenregen (Laburnum anagyroides), 31-08-2024. (d.j.b).jpg",
+    "originale": "originali/laburnum-anagyroides.jpg"
   },
   {
     "specie": "Spartium junceum",
     "nomeComune": "ginestra",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/spartium-junceum.jpg",
+    "file": "immagini/spartium-junceum.png",
     "autore": "Hans Hillewaert",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Spartium_junceum_(habitus).jpg",
-    "titolo": "File:Spartium junceum (habitus).jpg"
+    "titolo": "File:Spartium junceum (habitus).jpg",
+    "originale": "originali/spartium-junceum.jpg"
   },
   {
     "specie": "Lathyrus latifolius",
     "nomeComune": "",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/lathyrus-latifolius.jpg",
+    "file": "immagini/lathyrus-latifolius.png",
     "autore": "JackyM59",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Gesse_%C3%A0_larges_feuilles_(Lathyrus_latifolius).jpg",
-    "titolo": "File:Gesse à larges feuilles (Lathyrus latifolius).jpg"
+    "titolo": "File:Gesse à larges feuilles (Lathyrus latifolius).jpg",
+    "originale": "originali/lathyrus-latifolius.jpg"
   },
   {
     "specie": "Lathyrus vernus",
     "nomeComune": "",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/lathyrus-vernus.jpg",
+    "file": "immagini/lathyrus-vernus.png",
     "autore": "Robert Flogaus-Faust",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Lathyrus_vernus_3_RF.jpg",
-    "titolo": "File:Lathyrus vernus 3 RF.jpg"
+    "titolo": "File:Lathyrus vernus 3 RF.jpg",
+    "originale": "originali/lathyrus-vernus.jpg"
   },
   {
     "specie": "Lathyrus niger",
     "nomeComune": "",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/lathyrus-niger.jpg",
-    "autore": "",
-    "licenza": "Public domain",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Lathyrus_niger_eF.jpg",
-    "titolo": "File:Lathyrus niger eF.jpg"
+    "file": "immagini/lathyrus-niger.png",
+    "autore": "Krzysztof Ziarnek, Kenraiz",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Lathyrus_niger_kz07.jpg",
+    "titolo": "File:Lathyrus niger kz07.jpg",
+    "originale": "originali/lathyrus-niger.jpg"
   },
   {
     "specie": "Trifolium pratense",
     "nomeComune": "trifoglio",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/trifolium-pratense.jpg",
+    "file": "immagini/trifolium-pratense.png",
     "autore": "Ivar Leidus",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Trifolium_pratense_-_Keila.jpg",
-    "titolo": "File:Trifolium pratense - Keila.jpg"
+    "titolo": "File:Trifolium pratense - Keila.jpg",
+    "originale": "originali/trifolium-pratense.jpg"
   },
   {
     "specie": "Trifolium incarnatum",
     "nomeComune": "",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/trifolium-incarnatum.jpg",
+    "file": "immagini/trifolium-incarnatum.png",
     "autore": "Kritzolina",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Bienenwiese_Obermenzing_-_bee_meadow_01.jpg",
-    "titolo": "File:Bienenwiese Obermenzing - bee meadow 01.jpg"
+    "titolo": "File:Bienenwiese Obermenzing - bee meadow 01.jpg",
+    "originale": "originali/trifolium-incarnatum.jpg"
   },
   {
     "specie": "Vicia cracca",
     "nomeComune": "",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/vicia-cracca.jpg",
-    "autore": "Didier Descouens",
-    "licenza": "CC BY-SA 4.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Vicia_cracca_MHNT.BOT.2005.0.968.jpg",
-    "titolo": "File:Vicia cracca MHNT.BOT.2005.0.968.jpg"
+    "file": "immagini/vicia-cracca.png",
+    "autore": "Петров Эдуард",
+    "licenza": "CC0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Vicia_cracca_-_inflorescence.jpg",
+    "titolo": "File:Vicia cracca - inflorescence.jpg",
+    "originale": "originali/vicia-cracca.jpg"
   },
   {
     "specie": "Lotus corniculatus",
     "nomeComune": "ginestrino",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/lotus-corniculatus.jpg",
-    "autore": "Ivar Leidus",
+    "file": "immagini/lotus-corniculatus.png",
+    "autore": "Didier Descouens",
     "licenza": "CC BY-SA 4.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Lotus_corniculatus_infloerscence_-_Keila.jpg",
-    "titolo": "File:Lotus corniculatus infloerscence - Keila.jpg"
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:(MHNT)_Lotus_corniculatus_-_Inflorescence.jpg",
+    "titolo": "File:(MHNT) Lotus corniculatus - Inflorescence.jpg",
+    "originale": "originali/lotus-corniculatus.jpg"
   },
   {
     "specie": "Anthyllis vulneraria",
     "nomeComune": "",
     "gruppo": "Rosacee e leguminose",
-    "file": "immagini/anthyllis-vulneraria.jpg",
+    "file": "immagini/anthyllis-vulneraria.png",
     "autore": "Ivar Leidus",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Anthyllis_vulneraria_inflorescence_-_Niitv%C3%A4lja.jpg",
-    "titolo": "File:Anthyllis vulneraria inflorescence - Niitvälja.jpg"
+    "titolo": "File:Anthyllis vulneraria inflorescence - Niitvälja.jpg",
+    "originale": "originali/anthyllis-vulneraria.jpg"
   },
   {
     "specie": "Salvia pratensis",
     "nomeComune": "salvia dei prati",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/salvia-pratensis.jpg",
+    "file": "immagini/salvia-pratensis.png",
     "autore": "H. Zell",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Salvia_pratensis_006.jpg",
-    "titolo": "File:Salvia pratensis 006.jpg"
+    "titolo": "File:Salvia pratensis 006.jpg",
+    "originale": "originali/salvia-pratensis.jpg"
   },
   {
     "specie": "Salvia glutinosa",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/salvia-glutinosa.jpg",
+    "file": "immagini/salvia-glutinosa.png",
     "autore": "Zeynel Cebeci",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Salvia_glutinosa_-_Glutinous_sage_-_Oklu_%C5%9Falba.jpg",
-    "titolo": "File:Salvia glutinosa - Glutinous sage - Oklu şalba.jpg"
+    "titolo": "File:Salvia glutinosa - Glutinous sage - Oklu şalba.jpg",
+    "originale": "originali/salvia-glutinosa.jpg"
   },
   {
     "specie": "Lamium maculatum",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/lamium-maculatum.jpg",
+    "file": "immagini/lamium-maculatum.png",
     "autore": "Robert Flogaus-Faust",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Lamium_maculatum_RF.jpg",
-    "titolo": "File:Lamium maculatum RF.jpg"
+    "titolo": "File:Lamium maculatum RF.jpg",
+    "originale": "originali/lamium-maculatum.jpg"
   },
   {
     "specie": "Lamium album",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/lamium-album.jpg",
+    "file": "immagini/lamium-album.png",
     "autore": "Jörg Hempel",
     "licenza": "CC BY-SA 2.0 de",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Lamium_album_LC0137.jpg",
-    "titolo": "File:Lamium album LC0137.jpg"
+    "titolo": "File:Lamium album LC0137.jpg",
+    "originale": "originali/lamium-album.jpg"
   },
   {
     "specie": "Ajuga reptans",
     "nomeComune": "bugola",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/ajuga-reptans.jpg",
+    "file": "immagini/ajuga-reptans.png",
     "autore": "Didier Descouens",
     "licenza": "CC BY-SA 4.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:(MHNT)_Ajuga_reptans_-plant_habit.jpg",
-    "titolo": "File:(MHNT) Ajuga reptans -plant habit.jpg"
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:(MHNT)_Ajuga_reptans_-_Inflorescence.jpg",
+    "titolo": "File:(MHNT) Ajuga reptans - Inflorescence.jpg",
+    "originale": "originali/ajuga-reptans.jpg"
   },
   {
     "specie": "Origanum vulgare",
     "nomeComune": "origano",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/origanum-vulgare.jpg",
+    "file": "immagini/origanum-vulgare.png",
     "autore": "Ivar Leidus",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Origanum_vulgare_inflorescence_-_Keila.jpg",
-    "titolo": "File:Origanum vulgare inflorescence - Keila.jpg"
+    "titolo": "File:Origanum vulgare inflorescence - Keila.jpg",
+    "originale": "originali/origanum-vulgare.jpg"
   },
   {
     "specie": "Thymus praecox",
     "nomeComune": "timo",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/thymus-praecox.jpg",
-    "autore": "Krzysztof Golik",
-    "licenza": "CC BY-SA 4.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Thymus_praecox_at_Lac_de_Mines_d%27Or_(1).jpg",
-    "titolo": "File:Thymus praecox at Lac de Mines d'Or (1).jpg"
+    "file": "immagini/thymus-praecox.png",
+    "autore": "Björn S...",
+    "licenza": "CC BY-SA 2.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Thymus_praecox_(26996253554).jpg",
+    "titolo": "File:Thymus praecox (26996253554).jpg",
+    "originale": "originali/thymus-praecox.jpg"
   },
   {
     "specie": "Teucrium chamaedrys",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/teucrium-chamaedrys.jpg",
-    "autore": "Robert Flogaus-Faust",
+    "file": "immagini/teucrium-chamaedrys.png",
+    "autore": "Krzysztof Ziarnek, Kenraiz",
     "licenza": "CC BY 4.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Teucrium_chamaedrys_RF.jpg",
-    "titolo": "File:Teucrium chamaedrys RF.jpg"
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Teucrium_chamaedrys_kz07.jpg",
+    "titolo": "File:Teucrium chamaedrys kz07.jpg",
+    "originale": "originali/teucrium-chamaedrys.jpg"
   },
   {
     "specie": "Stachys officinalis",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/stachys-officinalis.jpg",
+    "file": "immagini/stachys-officinalis.png",
     "autore": "Robert Flogaus-Faust",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Stachys_officinalis_RF.jpg",
-    "titolo": "File:Stachys officinalis RF.jpg"
+    "titolo": "File:Stachys officinalis RF.jpg",
+    "originale": "originali/stachys-officinalis.jpg"
   },
   {
     "specie": "Prunella vulgaris",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/prunella-vulgaris.jpg",
+    "file": "immagini/prunella-vulgaris.png",
     "autore": "Ivar Leidus",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Prunella_vulgaris_-_harilik_k%C3%A4bihein.jpg",
-    "titolo": "File:Prunella vulgaris - harilik käbihein.jpg"
+    "titolo": "File:Prunella vulgaris - harilik käbihein.jpg",
+    "originale": "originali/prunella-vulgaris.jpg"
   },
   {
     "specie": "Borago officinalis",
     "nomeComune": "borragine",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/borago-officinalis.jpg",
+    "file": "immagini/borago-officinalis.png",
     "autore": "Hans Hillewaert",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Borago_officinalis_(flower).jpg",
-    "titolo": "File:Borago officinalis (flower).jpg"
+    "titolo": "File:Borago officinalis (flower).jpg",
+    "originale": "originali/borago-officinalis.jpg"
   },
   {
     "specie": "Anchusa azurea",
     "nomeComune": "buglossa",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/anchusa-azurea.jpg",
+    "file": "immagini/anchusa-azurea.png",
     "autore": "Christian Ferrer",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Anchusa_azurea,_Sainte-Lucie_Island,_Aude_01.jpg",
-    "titolo": "File:Anchusa azurea, Sainte-Lucie Island, Aude 01.jpg"
+    "titolo": "File:Anchusa azurea, Sainte-Lucie Island, Aude 01.jpg",
+    "originale": "originali/anchusa-azurea.jpg"
   },
   {
     "specie": "Echium vulgare",
     "nomeComune": "viperina",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/echium-vulgare.jpg",
-    "autore": "Ivar Leidus",
-    "licenza": "CC BY-SA 4.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Bombus_lapidarius_queen_-_Echium_vulgare_-_Keila.jpg",
-    "titolo": "File:Bombus lapidarius queen - Echium vulgare - Keila.jpg"
+    "file": "immagini/echium-vulgare.png",
+    "autore": "Hans Hillewaert",
+    "licenza": "CC BY-SA 3.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Echium_vulgare_(flowers).jpg",
+    "titolo": "File:Echium vulgare (flowers).jpg",
+    "originale": "originali/echium-vulgare.jpg"
   },
   {
     "specie": "Cerinthe major",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/cerinthe-major.jpg",
+    "file": "immagini/cerinthe-major.png",
     "autore": "Hans Hillewaert",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Cerinthe_major_(flowers).jpg",
-    "titolo": "File:Cerinthe major (flowers).jpg"
+    "titolo": "File:Cerinthe major (flowers).jpg",
+    "originale": "originali/cerinthe-major.jpg"
   },
   {
     "specie": "Pulmonaria officinalis",
     "nomeComune": "polmonaria",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/pulmonaria-officinalis.jpg",
+    "file": "immagini/pulmonaria-officinalis.png",
     "autore": "Nefronus",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Pulmonaria_officinalis_TK.jpg",
-    "titolo": "File:Pulmonaria officinalis TK.jpg"
+    "titolo": "File:Pulmonaria officinalis TK.jpg",
+    "originale": "originali/pulmonaria-officinalis.jpg"
   },
   {
     "specie": "Myosotis arvensis",
     "nomeComune": "nontiscordardimé",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/myosotis-arvensis.jpg",
+    "file": "immagini/myosotis-arvensis.png",
     "autore": "No machine-readable author provided. Fabelfroh assumed (based on copyright claims).",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Myosotis_arvensis.jpeg",
-    "titolo": "File:Myosotis arvensis.jpeg"
+    "titolo": "File:Myosotis arvensis.jpeg",
+    "originale": "originali/myosotis-arvensis.jpg"
   },
   {
     "specie": "Centranthus ruber",
     "nomeComune": "camarezza",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/centranthus-ruber.jpg",
+    "file": "immagini/centranthus-ruber.png",
     "autore": "Dominicus Johannes Bergsma",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Knop_van_spoorbloem_(Centranthus_ruber)_01.JPG",
-    "titolo": "File:Knop van spoorbloem (Centranthus ruber) 01.JPG"
+    "titolo": "File:Knop van spoorbloem (Centranthus ruber) 01.JPG",
+    "originale": "originali/centranthus-ruber.jpg"
   },
   {
     "specie": "Scabiosa columbaria",
     "nomeComune": "vedovina",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/scabiosa-columbaria.jpg",
+    "file": "immagini/scabiosa-columbaria.png",
     "autore": "Uoaei1",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Scabiosa_columbaria_Mitterbach_20190714.jpg",
-    "titolo": "File:Scabiosa columbaria Mitterbach 20190714.jpg"
+    "titolo": "File:Scabiosa columbaria Mitterbach 20190714.jpg",
+    "originale": "originali/scabiosa-columbaria.jpg"
   },
   {
     "specie": "Knautia arvensis",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/knautia-arvensis.jpg",
+    "file": "immagini/knautia-arvensis.png",
     "autore": "Darkone",
     "licenza": "CC BY-SA 2.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Acker-Witwenblume_Knautia_arvensis.jpg",
-    "titolo": "File:Acker-Witwenblume Knautia arvensis.jpg"
+    "titolo": "File:Acker-Witwenblume Knautia arvensis.jpg",
+    "originale": "originali/knautia-arvensis.jpg"
   },
   {
     "specie": "Sixalix atropurpurea",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/sixalix-atropurpurea.jpg",
+    "file": "immagini/sixalix-atropurpurea.png",
     "autore": "Krzysztof Ziarnek, Kenraiz",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Sixalix_atropurpurea_kz01.jpg",
-    "titolo": "File:Sixalix atropurpurea kz01.jpg"
+    "titolo": "File:Sixalix atropurpurea kz01.jpg",
+    "originale": "originali/sixalix-atropurpurea.jpg"
   },
   {
     "specie": "Lonicera caprifolium",
     "nomeComune": "caprifoglio",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/lonicera-caprifolium.jpg",
+    "file": "immagini/lonicera-caprifolium.png",
     "autore": "Dominicus Johannes Bergsma",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Bloemknoppen_van_een_Kamperfoelie_(Lonicera)_26-07-2020_(d.j.b.)_01.jpg",
-    "titolo": "File:Bloemknoppen van een Kamperfoelie (Lonicera) 26-07-2020 (d.j.b.) 01.jpg"
+    "titolo": "File:Bloemknoppen van een Kamperfoelie (Lonicera) 26-07-2020 (d.j.b.) 01.jpg",
+    "originale": "originali/lonicera-caprifolium.jpg"
   },
   {
     "specie": "Convolvulus tricolor",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/convolvulus-tricolor.jpg",
+    "file": "immagini/convolvulus-tricolor.png",
     "autore": "Alvesgaspar",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Convolvulus_April_2010-1.jpg",
-    "titolo": "File:Convolvulus April 2010-1.jpg"
+    "titolo": "File:Convolvulus April 2010-1.jpg",
+    "originale": "originali/convolvulus-tricolor.jpg"
   },
   {
     "specie": "Calystegia sepium",
     "nomeComune": "vilucchione",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/calystegia-sepium.jpg",
+    "file": "immagini/calystegia-sepium.png",
     "autore": "Dominicus Johannes Bergsma.",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Bloem_van_een_haagwinde_(Calystegia_sepium)._29-07-2026_(d.j.b.).jpg",
-    "titolo": "File:Bloem van een haagwinde (Calystegia sepium). 29-07-2026 (d.j.b.).jpg"
+    "titolo": "File:Bloem van een haagwinde (Calystegia sepium). 29-07-2026 (d.j.b.).jpg",
+    "originale": "originali/calystegia-sepium.jpg"
   },
   {
     "specie": "Ipomoea purpurea",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/ipomoea-purpurea.jpg",
+    "file": "immagini/ipomoea-purpurea.png",
     "autore": "Alvesgaspar",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Ipomoea_July_2011-4.jpg",
-    "titolo": "File:Ipomoea July 2011-4.jpg"
+    "titolo": "File:Ipomoea July 2011-4.jpg",
+    "originale": "originali/ipomoea-purpurea.jpg"
   },
   {
     "specie": "Digitalis lutea",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/digitalis-lutea.jpg",
-    "autore": "Bernd Haynold",
-    "licenza": "CC BY 2.5",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Digitalis_lutea_240606.jpg",
-    "titolo": "File:Digitalis lutea 240606.jpg"
+    "file": "immagini/digitalis-lutea.png",
+    "autore": "Krzysztof Ziarnek, Kenraiz",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Digitalis_lutea_kz03.jpg",
+    "titolo": "File:Digitalis lutea kz03.jpg",
+    "originale": "originali/digitalis-lutea.jpg"
   },
   {
     "specie": "Antirrhinum majus",
     "nomeComune": "bocca di leone",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/antirrhinum-majus.jpg",
+    "file": "immagini/antirrhinum-majus.png",
     "autore": "Christian Ferrer",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Antirrhinum_majus,_S%C3%A8te_03.jpg",
-    "titolo": "File:Antirrhinum majus, Sète 03.jpg"
+    "titolo": "File:Antirrhinum majus, Sète 03.jpg",
+    "originale": "originali/antirrhinum-majus.jpg"
   },
   {
     "specie": "Verbascum thapsus",
     "nomeComune": "tasso barbasso",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/verbascum-thapsus.jpg",
+    "file": "immagini/verbascum-thapsus.png",
     "autore": "Marc Ryckaert (MJJR)",
     "licenza": "CC BY 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Koningskaars_R01.jpg",
-    "titolo": "File:Koningskaars R01.jpg"
+    "titolo": "File:Koningskaars R01.jpg",
+    "originale": "originali/verbascum-thapsus.jpg"
   },
   {
     "specie": "Buddleja davidii",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/buddleja-davidii.jpg",
+    "file": "immagini/buddleja-davidii.png",
     "autore": "Franz van Duns",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Buddleja_davidii_inflorescence_high-detail_DSC1696-1.jpg",
-    "titolo": "File:Buddleja davidii inflorescence high-detail DSC1696-1.jpg"
+    "titolo": "File:Buddleja davidii inflorescence high-detail DSC1696-1.jpg",
+    "originale": "originali/buddleja-davidii.jpg"
   },
   {
     "specie": "Nerium oleander",
     "nomeComune": "oleandro",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/nerium-oleander.jpg",
+    "file": "immagini/nerium-oleander.png",
     "autore": "Joaquim Alves Gaspar",
     "licenza": "CC BY 2.5",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Purity.jpg",
-    "titolo": "File:Purity.jpg"
+    "titolo": "File:Purity.jpg",
+    "originale": "originali/nerium-oleander.jpg"
   },
   {
     "specie": "Vinca major",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/vinca-major.jpg",
+    "file": "immagini/vinca-major.png",
     "autore": "Dominicus Johannes Bergsma",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Bloem_van_Vinca_major_subsp._Hirsuta._Locatie,_Tuinreservaat_Jonkervallei.jpg",
-    "titolo": "File:Bloem van Vinca major subsp. Hirsuta. Locatie, Tuinreservaat Jonkervallei.jpg"
+    "titolo": "File:Bloem van Vinca major subsp. Hirsuta. Locatie, Tuinreservaat Jonkervallei.jpg",
+    "originale": "originali/vinca-major.jpg"
   },
   {
     "specie": "Vinca minor",
     "nomeComune": "pervinca",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/vinca-minor.jpg",
+    "file": "immagini/vinca-minor.png",
     "autore": "George Chernilevsky",
     "licenza": "Public domain",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Vinca_minor_2011_G2.jpg",
-    "titolo": "File:Vinca minor 2011 G2.jpg"
+    "titolo": "File:Vinca minor 2011 G2.jpg",
+    "originale": "originali/vinca-minor.jpg"
   },
   {
     "specie": "Dianthus sylvestris",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/dianthus-sylvestris.jpg",
+    "file": "immagini/dianthus-sylvestris.png",
     "autore": "No machine-readable author provided. Thommybe assumed (based on copyright claims).",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Dianthus_sylvestris.JPG",
-    "titolo": "File:Dianthus sylvestris.JPG"
+    "titolo": "File:Dianthus sylvestris.JPG",
+    "originale": "originali/dianthus-sylvestris.jpg"
   },
   {
     "specie": "Dianthus armeria",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/dianthus-armeria.jpg",
+    "file": "immagini/dianthus-armeria.png",
     "autore": "Didier Descouens",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:(MHNT)_Dianthus_armeria_-_Plant_habit.jpg",
-    "titolo": "File:(MHNT) Dianthus armeria - Plant habit.jpg"
+    "titolo": "File:(MHNT) Dianthus armeria - Plant habit.jpg",
+    "originale": "originali/dianthus-armeria.jpg"
   },
   {
     "specie": "Dianthus caryophyllus",
     "nomeComune": "garofano",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/dianthus-caryophyllus.jpg",
+    "file": "immagini/dianthus-caryophyllus.png",
     "autore": "Dinkun Chen",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Dianthus_caryophyllus_in_China_(17).jpg",
-    "titolo": "File:Dianthus caryophyllus in China (17).jpg"
+    "titolo": "File:Dianthus caryophyllus in China (17).jpg",
+    "originale": "originali/dianthus-caryophyllus.jpg"
   },
   {
     "specie": "Silene flos-cuculi",
     "nomeComune": "fior di cuculo",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/silene-flos-cuculi.jpg",
+    "file": "immagini/silene-flos-cuculi.png",
     "autore": "Ivar Leidus",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Silene_flos-cuculi_flower_-_Niitv%C3%A4lja.jpg",
-    "titolo": "File:Silene flos-cuculi flower - Niitvälja.jpg"
+    "titolo": "File:Silene flos-cuculi flower - Niitvälja.jpg",
+    "originale": "originali/silene-flos-cuculi.jpg"
   },
   {
     "specie": "Saponaria officinalis",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/saponaria-officinalis.jpg",
+    "file": "immagini/saponaria-officinalis.png",
     "autore": "Roger Culos",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Saponaria_officinalis_MHNT.BOT.40.40.jpg",
-    "titolo": "File:Saponaria officinalis MHNT.BOT.40.40.jpg"
+    "titolo": "File:Saponaria officinalis MHNT.BOT.40.40.jpg",
+    "originale": "originali/saponaria-officinalis.jpg"
   },
   {
     "specie": "Saponaria ocymoides",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/saponaria-ocymoides.jpg",
-    "autore": "Robert Flogaus-Faust",
-    "licenza": "CC BY 4.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Saponaria_ocymoides_RF.jpg",
-    "titolo": "File:Saponaria ocymoides RF.jpg"
+    "file": "immagini/saponaria-ocymoides.png",
+    "autore": "Agnieszka Kwiecień, Nova",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Saponaria_ocymoides_Mydlnica_bazyliowata_2022-05-22_03.jpg",
+    "titolo": "File:Saponaria ocymoides Mydlnica bazyliowata 2022-05-22 03.jpg",
+    "originale": "originali/saponaria-ocymoides.jpg"
   },
   {
     "specie": "Hesperis matronalis",
     "nomeComune": "violaciocca",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/hesperis-matronalis.jpg",
+    "file": "immagini/hesperis-matronalis.png",
     "autore": "Krzysztof Ziarnek, Kenraiz",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Hesperis_matronalis_kz01.jpg",
-    "titolo": "File:Hesperis matronalis kz01.jpg"
+    "titolo": "File:Hesperis matronalis kz01.jpg",
+    "originale": "originali/hesperis-matronalis.jpg"
   },
   {
     "specie": "Lunaria annua",
     "nomeComune": "monetina del papa",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/lunaria-annua.jpg",
+    "file": "immagini/lunaria-annua.png",
     "autore": "Christian Ferrer",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Lunaria_annua_-_Roquebrun_01.jpg",
-    "titolo": "File:Lunaria annua - Roquebrun 01.jpg"
+    "titolo": "File:Lunaria annua - Roquebrun 01.jpg",
+    "originale": "originali/lunaria-annua.jpg"
   },
   {
     "specie": "Erysimum cheiri",
     "nomeComune": "violacciocca gialla",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/erysimum-cheiri.jpg",
+    "file": "immagini/erysimum-cheiri.png",
     "autore": "Dominicus Johannes Bergsma",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Erysimum_cheiri.jpg",
-    "titolo": "File:Erysimum cheiri.jpg"
+    "titolo": "File:Erysimum cheiri.jpg",
+    "originale": "originali/erysimum-cheiri.jpg"
   },
   {
     "specie": "Iberis sempervirens",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/iberis-sempervirens.jpg",
+    "file": "immagini/iberis-sempervirens.png",
     "autore": "No machine-readable author provided. Heron2 assumed (based on copyright claims).",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Iberis_sempervirens.JPG",
-    "titolo": "File:Iberis sempervirens.JPG"
+    "titolo": "File:Iberis sempervirens.JPG",
+    "originale": "originali/iberis-sempervirens.jpg"
   },
   {
     "specie": "Calluna vulgaris",
     "nomeComune": "brugo",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/calluna-vulgaris.jpg",
-    "autore": "Robert Flogaus-Faust",
-    "licenza": "CC BY 4.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Calluna_vulgaris_RF.jpg",
-    "titolo": "File:Calluna vulgaris RF.jpg"
+    "file": "immagini/calluna-vulgaris.png",
+    "autore": "Tomas P.",
+    "licenza": "CC0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Calluna_vulgaris_107991844.jpg",
+    "titolo": "File:Calluna vulgaris 107991844.jpg",
+    "originale": "originali/calluna-vulgaris.jpg"
   },
   {
     "specie": "Erica arborea",
     "nomeComune": "erica arborea",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/erica-arborea.jpg",
+    "file": "immagini/erica-arborea.png",
     "autore": "Robert Flogaus-Faust",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Erica_arborea_RF.jpg",
-    "titolo": "File:Erica arborea RF.jpg"
+    "titolo": "File:Erica arborea RF.jpg",
+    "originale": "originali/erica-arborea.jpg"
   },
   {
     "specie": "Sedum album",
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/sedum-album.jpg",
-    "autore": "Frank Vincentz",
-    "licenza": "CC BY-SA 3.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Sedum_album_03_ies.jpg",
-    "titolo": "File:Sedum album 03 ies.jpg"
+    "file": "immagini/sedum-album.png",
+    "autore": "Valentin Hamon",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Sedum_album_109555571.jpg",
+    "titolo": "File:Sedum album 109555571.jpg",
+    "originale": "originali/sedum-album.jpg"
   },
   {
     "specie": "Sempervivum tectorum",
     "nomeComune": "semprevivo",
     "gruppo": "Labiate, boraginacee, altri",
-    "file": "immagini/sempervivum-tectorum.jpg",
+    "file": "immagini/sempervivum-tectorum.png",
     "autore": "Terragio67",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Sempervivum_tectorum_(diameter_15_cm).jpg",
-    "titolo": "File:Sempervivum tectorum (diameter 15 cm).jpg"
+    "titolo": "File:Sempervivum tectorum (diameter 15 cm).jpg",
+    "originale": "originali/sempervivum-tectorum.jpg"
   },
   {
     "specie": "Bellis perennis",
     "nomeComune": "margherita",
     "gruppo": "Composite",
-    "file": "immagini/bellis-perennis.jpg",
+    "file": "immagini/bellis-perennis.png",
     "autore": "Grand-Duc",
     "licenza": "CC BY-SA 3.0 de",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Bellis_perennis_full_plant.jpg",
-    "titolo": "File:Bellis perennis full plant.jpg"
+    "titolo": "File:Bellis perennis full plant.jpg",
+    "originale": "originali/bellis-perennis.jpg"
   },
   {
     "specie": "Leucanthemum vulgare",
     "nomeComune": "margherita dei prati",
     "gruppo": "Composite",
-    "file": "immagini/leucanthemum-vulgare.jpg",
+    "file": "immagini/leucanthemum-vulgare.png",
     "autore": "Photo by and (c)2008 Derek Ramsey (Ram-Man).  Co-attribution must be given to the Chanticleer Garden.",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Leucanthemum_vulgare_%27Filigran%27_Flower_2200px.jpg",
-    "titolo": "File:Leucanthemum vulgare 'Filigran' Flower 2200px.jpg"
+    "titolo": "File:Leucanthemum vulgare 'Filigran' Flower 2200px.jpg",
+    "originale": "originali/leucanthemum-vulgare.jpg"
   },
   {
     "specie": "Matricaria chamomilla",
     "nomeComune": "camomilla",
     "gruppo": "Composite",
-    "file": "immagini/matricaria-chamomilla.jpg",
-    "autore": "JackyM59",
-    "licenza": "CC BY-SA 4.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Camomille_sauvage_(Matricaria_chamomilla),_coquelicots_(Papaver_rhoeas)_au_bord_d%27un_champ_d%27orge_(Hordeum_vulgare).jpg",
-    "titolo": "File:Camomille sauvage (Matricaria chamomilla), coquelicots (Papaver rhoeas) au bord d'un champ d'orge (Hordeum vulgare).jpg"
+    "file": "immagini/matricaria-chamomilla.png",
+    "autore": "Robert Flogaus-Faust",
+    "licenza": "CC BY 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Matricaria_chamomilla_2_RF.jpg",
+    "titolo": "File:Matricaria chamomilla 2 RF.jpg",
+    "originale": "originali/matricaria-chamomilla.jpg"
   },
   {
     "specie": "Calendula officinalis",
     "nomeComune": "calendula",
     "gruppo": "Composite",
-    "file": "immagini/calendula-officinalis.jpg",
+    "file": "immagini/calendula-officinalis.png",
     "autore": "Dominicus Johannes Bergsma",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Zaaddoos_van_een_goudsbloem_(Calendula_officinalis)_11-09-2020_(d.j.b.).jpg",
-    "titolo": "File:Zaaddoos van een goudsbloem (Calendula officinalis) 11-09-2020 (d.j.b.).jpg"
+    "titolo": "File:Zaaddoos van een goudsbloem (Calendula officinalis) 11-09-2020 (d.j.b.).jpg",
+    "originale": "originali/calendula-officinalis.jpg"
   },
   {
     "specie": "Cyanus segetum",
     "nomeComune": "fiordaliso",
     "gruppo": "Composite",
-    "file": "immagini/cyanus-segetum.jpg",
+    "file": "immagini/cyanus-segetum.png",
     "autore": "Robert Flogaus-Faust",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Centaurea_cyanus_RF.jpg",
-    "titolo": "File:Centaurea cyanus RF.jpg"
+    "titolo": "File:Centaurea cyanus RF.jpg",
+    "originale": "originali/cyanus-segetum.jpg"
   },
   {
     "specie": "Centaurea scabiosa",
     "nomeComune": "",
     "gruppo": "Composite",
-    "file": "immagini/centaurea-scabiosa.jpg",
+    "file": "immagini/centaurea-scabiosa.png",
     "autore": "Ivar Leidus",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Bombus_rupestris_-_Centaurea_scabiosa_-_Keila2.jpg",
-    "titolo": "File:Bombus rupestris - Centaurea scabiosa - Keila2.jpg"
+    "titolo": "File:Bombus rupestris - Centaurea scabiosa - Keila2.jpg",
+    "originale": "originali/centaurea-scabiosa.jpg"
   },
   {
     "specie": "Centaurea jacea",
     "nomeComune": "",
     "gruppo": "Composite",
-    "file": "immagini/centaurea-jacea.jpg",
+    "file": "immagini/centaurea-jacea.png",
     "autore": "Uoaei1",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Centaurea_jacea_01.JPG",
-    "titolo": "File:Centaurea jacea 01.JPG"
+    "titolo": "File:Centaurea jacea 01.JPG",
+    "originale": "originali/centaurea-jacea.jpg"
   },
   {
     "specie": "Cichorium intybus",
     "nomeComune": "cicoria",
     "gruppo": "Composite",
-    "file": "immagini/cichorium-intybus.jpg",
+    "file": "immagini/cichorium-intybus.png",
     "autore": "Alvesgaspar",
     "licenza": "CC BY 2.5",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Cichorium_intybus-alvesgaspar1.jpg",
-    "titolo": "File:Cichorium intybus-alvesgaspar1.jpg"
+    "titolo": "File:Cichorium intybus-alvesgaspar1.jpg",
+    "originale": "originali/cichorium-intybus.jpg"
   },
   {
     "specie": "Cynara cardunculus",
     "nomeComune": "cardo",
     "gruppo": "Composite",
-    "file": "immagini/cynara-cardunculus.jpg",
+    "file": "immagini/cynara-cardunculus.png",
     "autore": "Petro Stelte",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Cynara-cardunculus-Sitia-Crete-Greece-2.jpg",
-    "titolo": "File:Cynara-cardunculus-Sitia-Crete-Greece-2.jpg"
+    "titolo": "File:Cynara-cardunculus-Sitia-Crete-Greece-2.jpg",
+    "originale": "originali/cynara-cardunculus.jpg"
   },
   {
     "specie": "Carlina vulgaris",
     "nomeComune": "carlina",
     "gruppo": "Composite",
-    "file": "immagini/carlina-vulgaris.jpg",
+    "file": "immagini/carlina-vulgaris.png",
     "autore": "H. Zell",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Carlina_vulgaris_001.JPG",
-    "titolo": "File:Carlina vulgaris 001.JPG"
+    "titolo": "File:Carlina vulgaris 001.JPG",
+    "originale": "originali/carlina-vulgaris.jpg"
   },
   {
     "specie": "Achillea millefolium",
     "nomeComune": "millefoglio",
     "gruppo": "Composite",
-    "file": "immagini/achillea-millefolium.jpg",
+    "file": "immagini/achillea-millefolium.png",
     "autore": "Petar Milošević",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Yarrow_(Achillea_millefolium).jpg",
-    "titolo": "File:Yarrow (Achillea millefolium).jpg"
+    "titolo": "File:Yarrow (Achillea millefolium).jpg",
+    "originale": "originali/achillea-millefolium.jpg"
   },
   {
     "specie": "Helichrysum italicum",
     "nomeComune": "elicriso",
     "gruppo": "Composite",
-    "file": "immagini/helichrysum-italicum.jpg",
+    "file": "immagini/helichrysum-italicum.png",
     "autore": "Fernando Losada Rodríguez",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Helichrysum_italicum_spp_serotinum.000_-_Islas_Cies.JPG",
-    "titolo": "File:Helichrysum italicum spp serotinum.000 - Islas Cies.JPG"
+    "titolo": "File:Helichrysum italicum spp serotinum.000 - Islas Cies.JPG",
+    "originale": "originali/helichrysum-italicum.jpg"
   },
   {
     "specie": "Inula helenium",
     "nomeComune": "",
     "gruppo": "Composite",
-    "file": "immagini/inula-helenium.jpg",
+    "file": "immagini/inula-helenium.png",
     "autore": "Agnieszka Kwiecień, Nova",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Inula_helenium_Oman_wielki_2020-07-22_01.jpg",
-    "titolo": "File:Inula helenium Oman wielki 2020-07-22 01.jpg"
+    "titolo": "File:Inula helenium Oman wielki 2020-07-22 01.jpg",
+    "originale": "originali/inula-helenium.jpg"
   },
   {
     "specie": "Pulicaria dysenterica",
     "nomeComune": "",
     "gruppo": "Composite",
-    "file": "immagini/pulicaria-dysenterica.jpg",
+    "file": "immagini/pulicaria-dysenterica.png",
     "autore": "Robert Flogaus-Faust",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Pulicaria_dysenterica_RF.jpg",
-    "titolo": "File:Pulicaria dysenterica RF.jpg"
+    "titolo": "File:Pulicaria dysenterica RF.jpg",
+    "originale": "originali/pulicaria-dysenterica.jpg"
   },
   {
     "specie": "Solidago virgaurea",
     "nomeComune": "verga d'oro",
     "gruppo": "Composite",
-    "file": "immagini/solidago-virgaurea.jpg",
+    "file": "immagini/solidago-virgaurea.png",
     "autore": "Krzysztof Ziarnek, Kenraiz",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Solidago_virgaurea_kz11.jpg",
-    "titolo": "File:Solidago virgaurea kz11.jpg"
+    "titolo": "File:Solidago virgaurea kz11.jpg",
+    "originale": "originali/solidago-virgaurea.jpg"
   },
   {
     "specie": "Tagetes erecta",
     "nomeComune": "tagete",
     "gruppo": "Composite",
-    "file": "immagini/tagetes-erecta.jpg",
+    "file": "immagini/tagetes-erecta.png",
     "autore": "Joydeep",
     "licenza": "CC BY-SA 3.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Tagetes_erecta_26122014_(2).jpg",
-    "titolo": "File:Tagetes erecta 26122014 (2).jpg"
+    "titolo": "File:Tagetes erecta 26122014 (2).jpg",
+    "originale": "originali/tagetes-erecta.jpg"
   },
   {
     "specie": "Cota tinctoria",
     "nomeComune": "camomilla dei tintori",
     "gruppo": "Composite",
-    "file": "immagini/cota-tinctoria.jpg",
+    "file": "immagini/cota-tinctoria.png",
     "autore": "Agnes Monkelbaan",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Bloem_van_een_gele_kamille_(Cota_tinctoria)_24-06-2026._(actm.).jpg",
-    "titolo": "File:Bloem van een gele kamille (Cota tinctoria) 24-06-2026. (actm.).jpg"
+    "titolo": "File:Bloem van een gele kamille (Cota tinctoria) 24-06-2026. (actm.).jpg",
+    "originale": "originali/cota-tinctoria.jpg"
   },
   {
     "specie": "Taraxacum officinale",
     "nomeComune": "tarassaco",
     "gruppo": "Composite",
-    "file": "immagini/taraxacum-officinale.jpg",
+    "file": "immagini/taraxacum-officinale.png",
     "autore": "Dominicus Johannes Bergsma",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Gesloten_bloem_van_de_paardenbloem_(Taraxacum_officinale)_09-05-2021._(d.j.b)_02.jpg",
-    "titolo": "File:Gesloten bloem van de paardenbloem (Taraxacum officinale) 09-05-2021. (d.j.b) 02.jpg"
+    "titolo": "File:Gesloten bloem van de paardenbloem (Taraxacum officinale) 09-05-2021. (d.j.b) 02.jpg",
+    "originale": "originali/taraxacum-officinale.jpg"
   },
   {
     "specie": "Tussilago farfara",
     "nomeComune": "tossilaggine",
     "gruppo": "Composite",
-    "file": "immagini/tussilago-farfara.jpg",
+    "file": "immagini/tussilago-farfara.png",
     "autore": "The Cosmonaut",
     "licenza": "CC BY-SA 2.5 ca",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Tussilago_farfara_-_Rouge_Park.jpg",
-    "titolo": "File:Tussilago farfara - Rouge Park.jpg"
+    "titolo": "File:Tussilago farfara - Rouge Park.jpg",
+    "originale": "originali/tussilago-farfara.jpg"
   },
   {
     "specie": "Xeranthemum cylindraceum",
     "nomeComune": "",
     "gruppo": "Composite",
-    "file": "immagini/xeranthemum-cylindraceum.jpg",
+    "file": "immagini/xeranthemum-cylindraceum.png",
     "autore": "Yoan MARTIN",
     "licenza": "CC BY-SA 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Xeranthemum_cylindraceum_(Y._Martin)_01.jpg",
-    "titolo": "File:Xeranthemum cylindraceum (Y. Martin) 01.jpg"
+    "titolo": "File:Xeranthemum cylindraceum (Y. Martin) 01.jpg",
+    "originale": "originali/xeranthemum-cylindraceum.jpg"
   },
   {
     "specie": "Eupatorium cannabinum",
     "nomeComune": "",
     "gruppo": "Composite",
-    "file": "immagini/eupatorium-cannabinum.jpg",
+    "file": "immagini/eupatorium-cannabinum.png",
     "autore": "Renée Kools",
     "licenza": "CC BY 4.0",
     "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Eupatorium_cannabinum_2025-07-23-4.jpg",
-    "titolo": "File:Eupatorium cannabinum 2025-07-23-4.jpg"
+    "titolo": "File:Eupatorium cannabinum 2025-07-23-4.jpg",
+    "originale": "originali/eupatorium-cannabinum.jpg"
   }
 ]
