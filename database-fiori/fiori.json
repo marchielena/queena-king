@@ -414,10 +414,10 @@
     "nomeComune": "",
     "gruppo": "Anemoni, ranuncoli e simili",
     "file": "immagini/adonis-annua.jpg",
-    "autore": "Photo by and (c)2008 Derek Ramsey (Ram-Man).  Co-attribution must be given to the Chanticleer Garden.",
+    "autore": "",
     "licenza": "CC BY-SA 3.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Adonis_annua_Plants.JPG",
-    "titolo": "File:Adonis annua Plants.JPG"
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Adonis_annua_flor.jpg",
+    "titolo": "File:Adonis annua flor.jpg"
   },
   {
     "specie": "Helleborus viridis",
@@ -534,10 +534,10 @@
     "nomeComune": "papavero",
     "gruppo": "Anemoni, ranuncoli e simili",
     "file": "immagini/papaver-rhoeas.jpg",
-    "autore": "JackyM59",
-    "licenza": "CC BY-SA 4.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Camomille_sauvage_(Matricaria_chamomilla),_coquelicots_(Papaver_rhoeas)_au_bord_d%27un_champ_d%27orge_(Hordeum_vulgare).jpg",
-    "titolo": "File:Camomille sauvage (Matricaria chamomilla), coquelicots (Papaver rhoeas) au bord d'un champ d'orge (Hordeum vulgare).jpg"
+    "autore": "Robert Flogaus-Faust",
+    "licenza": "CC BY 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_RF.jpg",
+    "titolo": "File:Papaver rhoeas RF.jpg"
   },
   {
     "specie": "Papaver dubium",
@@ -624,10 +624,10 @@
     "nomeComune": "centocchio",
     "gruppo": "Viole, primule, ciclamini",
     "file": "immagini/anagallis-arvensis.jpg",
-    "autore": "Hans Hillewaert",
-    "licenza": "CC BY-SA 3.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Anagallis_arvensis_(habitus).jpg",
-    "titolo": "File:Anagallis arvensis (habitus).jpg"
+    "autore": "Cbaile19",
+    "licenza": "CC0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Anagallis_arvensis,_202306-30,_South_Side,_01.jpg",
+    "titolo": "File:Anagallis arvensis, 202306-30, South Side, 01.jpg"
   },
   {
     "specie": "Campanula persicifolia",
@@ -754,10 +754,10 @@
     "nomeComune": "eliantemo",
     "gruppo": "Geranii, cisti, lini, ipericio",
     "file": "immagini/helianthemum-nummularium.jpg",
-    "autore": "H. Zell",
-    "licenza": "CC BY-SA 3.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Helianthemum_nummularium_ssp._obscurum_001.JPG",
-    "titolo": "File:Helianthemum nummularium ssp. obscurum 001.JPG"
+    "autore": "Daniel Ballmer",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Helianthemum_nummularium_Bl%C3%BCten.jpg",
+    "titolo": "File:Helianthemum nummularium Blüten.jpg"
   },
   {
     "specie": "Linum tenuifolium",
@@ -824,10 +824,10 @@
     "nomeComune": "",
     "gruppo": "Geranii, cisti, lini, ipericio",
     "file": "immagini/epilobium-hirsutum.jpg",
-    "autore": "Colin",
-    "licenza": "CC BY-SA 3.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Epilobium_hirsutum_-_Seed_head_-_Triptych.jpg",
-    "titolo": "File:Epilobium hirsutum - Seed head - Triptych.jpg"
+    "autore": "Kieran Roy Powell",
+    "licenza": "CC BY 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Epilobium_hirsutum_Lincolnshire_2026_Flower.jpg",
+    "titolo": "File:Epilobium hirsutum Lincolnshire 2026 Flower.jpg"
   },
   {
     "specie": "Rosa canina",
@@ -874,10 +874,10 @@
     "nomeComune": "",
     "gruppo": "Rosacee e leguminose",
     "file": "immagini/potentilla-recta.jpg",
-    "autore": "Jerzy Opioła",
+    "autore": "Argo Navis",
     "licenza": "CC BY-SA 4.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Potentilla_recta_a1.jpg",
-    "titolo": "File:Potentilla recta a1.jpg"
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Potentilla_recta,_Nutjak_fortress,_Croatia_20230604_03.jpg",
+    "titolo": "File:Potentilla recta, Nutjak fortress, Croatia 20230604 03.jpg"
   },
   {
     "specie": "Potentilla reptans",
@@ -904,10 +904,10 @@
     "nomeComune": "prugnolo",
     "gruppo": "Rosacee e leguminose",
     "file": "immagini/prunus-spinosa.jpg",
-    "autore": "Charles J. Sharp",
-    "licenza": "CC BY-SA 3.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Peacock_butterfly_(Aglais_io)_2.jpg",
-    "titolo": "File:Peacock butterfly (Aglais io) 2.jpg"
+    "autore": "Krzysztof Ziarnek, Kenraiz",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Prunus_spinosa_kz11.jpg",
+    "titolo": "File:Prunus spinosa kz11.jpg"
   },
   {
     "specie": "Prunus dulcis",
@@ -1304,10 +1304,10 @@
     "nomeComune": "",
     "gruppo": "Labiate, boraginacee, altri",
     "file": "immagini/buddleja-davidii.jpg",
-    "autore": "Böhringer Friedrich",
-    "licenza": "CC BY-SA 2.5",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Distelfalter,_Vanessa_cardui_AUF_Schmetterlingsflieder,_Buddleja_davidii_1.JPG",
-    "titolo": "File:Distelfalter, Vanessa cardui AUF Schmetterlingsflieder, Buddleja davidii 1.JPG"
+    "autore": "Franz van Duns",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Buddleja_davidii_inflorescence_high-detail_DSC1696-1.jpg",
+    "titolo": "File:Buddleja davidii inflorescence high-detail DSC1696-1.jpg"
   },
   {
     "specie": "Nerium oleander",
@@ -1364,10 +1364,10 @@
     "nomeComune": "garofano",
     "gruppo": "Labiate, boraginacee, altri",
     "file": "immagini/dianthus-caryophyllus.jpg",
-    "autore": "Didier Descouens",
+    "autore": "Dinkun Chen",
     "licenza": "CC BY-SA 4.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:(MHNT)_Dysmachus_trigonus_on_Dianthus_caryophyllus.jpg",
-    "titolo": "File:(MHNT) Dysmachus trigonus on Dianthus caryophyllus.jpg"
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Dianthus_caryophyllus_in_China_(17).jpg",
+    "titolo": "File:Dianthus caryophyllus in China (17).jpg"
   },
   {
     "specie": "Silene flos-cuculi",
@@ -1545,9 +1545,9 @@
     "gruppo": "Composite",
     "file": "immagini/centaurea-jacea.jpg",
     "autore": "Uoaei1",
-    "licenza": "CC BY-SA 4.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Argynnis_adippe_auf_Centaurea_jacea_01.jpg",
-    "titolo": "File:Argynnis adippe auf Centaurea jacea 01.jpg"
+    "licenza": "CC BY-SA 3.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Centaurea_jacea_01.JPG",
+    "titolo": "File:Centaurea jacea 01.JPG"
   },
   {
     "specie": "Cichorium intybus",
@@ -1604,10 +1604,10 @@
     "nomeComune": "",
     "gruppo": "Composite",
     "file": "immagini/inula-helenium.jpg",
-    "autore": "C T Johansson",
-    "licenza": "CC BY 3.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Inula_helenium-IMG_8480.jpg",
-    "titolo": "File:Inula helenium-IMG 8480.jpg"
+    "autore": "Agnieszka Kwiecień, Nova",
+    "licenza": "CC BY-SA 4.0",
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Inula_helenium_Oman_wielki_2020-07-22_01.jpg",
+    "titolo": "File:Inula helenium Oman wielki 2020-07-22 01.jpg"
   },
   {
     "specie": "Pulicaria dysenterica",
@@ -1624,10 +1624,10 @@
     "nomeComune": "verga d'oro",
     "gruppo": "Composite",
     "file": "immagini/solidago-virgaurea.jpg",
-    "autore": "Ivar Leidus",
+    "autore": "Krzysztof Ziarnek, Kenraiz",
     "licenza": "CC BY-SA 4.0",
-    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Bombus_cryptarum_-_Solidago_virgaurea_-_Keila.jpg",
-    "titolo": "File:Bombus cryptarum - Solidago virgaurea - Keila.jpg"
+    "paginaOrigine": "https://commons.wikimedia.org/wiki/File:Solidago_virgaurea_kz11.jpg",
+    "titolo": "File:Solidago virgaurea kz11.jpg"
   },
   {
     "specie": "Tagetes erecta",
