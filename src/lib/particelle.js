@@ -6,7 +6,7 @@ import { onda } from './fiore'
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v))
 const ease = (t) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2)
 // tempi della scena (secondi): i granelli si staccano, restano sospesi e poi corrono a formare il fiore
-const INIZIO_RACCOLTA = 3.8, SPAZIO_RACCOLTA = 5.5, VIAGGIO = 1.8
+const INIZIO_RACCOLTA = 0.9, SPAZIO_RACCOLTA = 3.2, VIAGGIO = 2.2
 
 const rand = (a, b) => a + Math.random() * (b - a)
 
@@ -31,12 +31,15 @@ export function creaScomposizione({ sorgente, segmentatore, reg, map, fiore = nu
     mw = m.width
     mh = m.height
     const dati = m.getAsUint8Array()
-    // il modello non dice se la persona è 0 o 1: la persona è la classe meno estesa dentro la zona
+    // il modello non dice se la persona è 0 o 1: la persona è la classe che c'è sul volto (centro della zona)
+    const cxm = Math.floor(((reg.x0 + reg.x1) / 2) * mw), cym = Math.floor((reg.y0 + (reg.y1 - reg.y0) * 0.4) * mh)
     let uno = 0, tot = 0
-    const x0 = Math.floor(reg.x0 * mw), x1 = Math.floor(reg.x1 * mw)
-    const y0 = Math.floor(reg.y0 * mh), y1 = Math.floor(reg.y1 * mh)
-    for (let y = y0; y < y1; y += 4) for (let x = x0; x < x1; x += 4) { tot++; if (dati[y * mw + x] > 0) uno++ }
-    const valePersona = uno / Math.max(1, tot) < 0.5 ? 1 : 0
+    const rr = Math.max(2, Math.floor(mw * 0.04))
+    for (let y = cym - rr; y <= cym + rr; y += 2) for (let x = cxm - rr; x <= cxm + rr; x += 2) {
+      if (x < 0 || y < 0 || x >= mw || y >= mh) continue
+      tot++; if (dati[y * mw + x] > 0) uno++
+    }
+    const valePersona = uno / Math.max(1, tot) >= 0.5 ? 1 : 0
     persona = (x, y) => (dati[Math.min(mh - 1, y) * mw + Math.min(mw - 1, x)] > 0 ? 1 : 0) === valePersona
     r.close?.()
     m.close?.()
@@ -71,7 +74,7 @@ export function creaScomposizione({ sorgente, segmentatore, reg, map, fiore = nu
       const k = (y * vw + x) * 4
       R[i] = pixel[k]; G[i] = pixel[k + 1]; B[i] = pixel[k + 2]
       const dn = Math.hypot(x - cx, y - cy) / maxD
-      ritardo[i] = 0.9 + 2.6 * dn + rand(0, 1.5) // dai bordi verso il volto
+      ritardo[i] = fiore ? 0.2 + 0.5 * dn + rand(0, 0.3) : 0.9 + 2.6 * dn + rand(0, 1.5) // dai bordi verso il volto
       vita[i] = rand(2.5, 5.5)
       forza[i] = rand(0.4, 1.6)
       fase[i] = rand(0, 6.28)
@@ -115,7 +118,12 @@ export function creaScomposizione({ sorgente, segmentatore, reg, map, fiore = nu
         const lt = Math.min(t - ritardo[j], 2.2) // dopo un po' i granelli restano sospesi, non scappano via
         let x = X[j], y = Y[j], a = 1
         let r = R[j], g = G[j], b = B[j], tam = sz
-        if (lt <= 0) {
+        if (fiore) {
+          // nessuna deriva: i granelli restano al loro posto (con un tremolio) finché non partono verso il fiore
+          const tr0 = Math.min(1, t / 0.6) * 1.4
+          x += Math.sin(fase[j] + t * 17) * tr0
+          y += Math.cos(fase[j] * 1.3 + t * 15) * tr0
+        } else if (lt <= 0) {
           // prima di staccarsi, un leggero tremolio
           const tr0 = Math.min(1, t / 1.5) * 1.6
           x += Math.sin(fase[j] + t * 17) * tr0
@@ -152,31 +160,18 @@ export function creaScomposizione({ sorgente, segmentatore, reg, map, fiore = nu
   }
 }
 
-// Il video si disfa a strisce orizzontali (glitch) e poi sparisce lasciando solo i granelli
+// Il video si spegne piano fino al nero e restano solo i granelli
 export function disegnaVideoGlitch(ctx, video, map, t) {
-  const { W, H, s, ox, oy } = map
+  const { W, s, ox, oy } = map
   const vw = video.videoWidth || video.width
   const vh = video.videoHeight || video.height
-  const alpha = t < 0.5 ? 1 : Math.max(0, 1 - (t - 0.5) / 1.7)
+  const alpha = Math.max(0, 1 - t / 1.8)
   if (alpha <= 0) return
   ctx.save()
   ctx.globalAlpha = alpha
   ctx.filter = 'grayscale(1) contrast(1.15) brightness(0.75)'
-  const strisce = 16
-  const forzaGlitch = t < 2.2 ? Math.min(1, t / 0.6) * 60 : 0
-  const seme = Math.floor(t * 11) // cambia ~11 volte al secondo
-  for (let b = 0; b < strisce; b++) {
-    const y0 = (b / strisce) * vh, h = vh / strisce
-    const casuale = Math.sin(seme * 12.9898 + b * 78.233) * 43758.5453
-    const spost = ((casuale - Math.floor(casuale)) - 0.5) * 2 * forzaGlitch
-    ctx.save()
-    ctx.beginPath()
-    ctx.rect(0, y0 * s + oy, W, h * s + 1)
-    ctx.clip()
-    ctx.translate(W + spost, 0)
-    ctx.scale(-1, 1)
-    ctx.drawImage(video, ox, oy, vw * s, vh * s)
-    ctx.restore()
-  }
+  ctx.translate(W, 0)
+  ctx.scale(-1, 1)
+  ctx.drawImage(video, ox, oy, vw * s, vh * s)
   ctx.restore()
 }
