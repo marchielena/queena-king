@@ -1,4 +1,4 @@
-# =====================================================================
+﻿# =====================================================================
 # IDENTITA' -> FIORE  +  REGIA DEL PROCESSO
 # Il processo ha 4 stati, uno dopo l'altro:
 # 1. ATTESA: aspetta un volto (per almeno 1 secondo). Si vede la camera.
@@ -20,7 +20,7 @@
 # =====================================================================
 import math
 
-SCAN = 8.0          # secondi di scansione
+SCAN = 6.0          # secondi di scansione
 TRASF = 7.0         # secondi di trasformazione persona -> fiore
 FASCIA = 0.06
 TOLLERANZA = 0.035
