@@ -123,7 +123,7 @@ def passo():
         # fase: persona fino al 40%, poi passa al fiore fra il 40% e il 60%
         fase = max(0.0, min(1.0, (t - 0.4) / 0.2))
         # caos: sale dal 10% al 50% (picco), poi scende fino al 100%
-        caos = math.sin(math.pi * max(0.0, min(1.0, (t - 0.1) / 0.85))) ** 1.5
+        caos = math.sin(math.pi * max(0.0, min(1.0, (t - 0.25) / 0.7))) ** 1.5
         _regia(1, fase, caos)
         _testo('')
         if t >= 1.0:
