@@ -28,3 +28,8 @@ dist-ssr
 .wrangler
 .dev.vars
 .claude/
+
+# TouchDesigner: file generati, non servono su GitHub
+0002_10_12_2026/fiori-cache/
+0002_10_12_2026/Backup/
+__pycache__/
