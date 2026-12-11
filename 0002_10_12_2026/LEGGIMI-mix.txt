@@ -1,0 +1,23 @@
+﻿FIORE_DATA-ART_MIX.TOE  -  scansione di frappioloide + resto del file di Erica
+==========================================================================
+COSA E'
+  Copia del file fiore_data-art_scansione.toe (main) in cui e' stata sostituita SOLO la
+  fase di scansione con quella di face_detect_frappioloide: webcam in bianco e nero con
+  le finestre sulle parti del viso (brow, eye, nose, mouth, jaw, face) e i dati reali.
+  Tutto il resto (pixel, caos, scritte, fiore dal database) e' rimasto del file originale.
+COSA CAMBIA
+  - Scansione: 6 secondi (prima 4). Il tempo non e' piu' scritto a schermo.
+  - Nuovo contenitore /project1/volto_fiore = scansione di frappioloide, collegata al
+    plugin MediaPipe gia' presente nel file (non ne carica un secondo).
+  - vista_scansione ora legge volto_fiore/scena_scansione.
+  - Il tasto 1 riparte, come prima.
+COME CAMBIARE
+  - Durata: nodo scansione/identita, riga SCAN = 6.0
+  - Finestre e colori: pannello del contenitore volto_fiore.
+SERVE accanto al file: mediapipe/MediaPipe.tox (non e' su GitHub, e' troppo grande).
+
+CORREZIONI (dopo la prima prova)
+  - Scansione non piu' specchiata: ora ha lo stesso verso della camera usata dal resto del file.
+  - La foto non si deforma piu': niente glitch ne' grana sulla persona. Al momento dello
+    "scatto" (quando parte il passaggio ai pixel) l'immagine si FERMA (nodi cache_camera e
+    cache_sagoma in fiore_dataart) e poi si scompone in frammenti. Il fermo si toglie col tasto 1.
