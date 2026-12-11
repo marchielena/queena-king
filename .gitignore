@@ -36,3 +36,6 @@ __pycache__/
 
 # Componente MediaPipe (troppo grande per GitHub)
 0002_10_12_2026/mediapipe/MediaPipe.tox
+
+# Archivio dei fiori generati: contiene le foto delle persone, resta sul computer
+0002_10_12_2026/database-generati/
