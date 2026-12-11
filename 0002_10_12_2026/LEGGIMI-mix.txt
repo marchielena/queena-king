@@ -15,3 +15,9 @@ COME CAMBIARE
   - Durata: nodo scansione/identita, riga SCAN = 6.0
   - Finestre e colori: pannello del contenitore volto_fiore.
 SERVE accanto al file: mediapipe/MediaPipe.tox (non e' su GitHub, e' troppo grande).
+
+CORREZIONI (dopo la prima prova)
+  - Scansione non piu' specchiata: ora ha lo stesso verso della camera usata dal resto del file.
+  - La foto non si deforma piu': niente glitch ne' grana sulla persona. Al momento dello
+    "scatto" (quando parte il passaggio ai pixel) l'immagine si FERMA (nodi cache_camera e
+    cache_sagoma in fiore_dataart) e poi si scompone in frammenti. Il fermo si toglie col tasto 1.
