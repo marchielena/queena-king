@@ -1,0 +1,27 @@
+VERSIONE LUNGA - da incollare in ElevenLabs (le pause sono già scritte come <break time="1.0s" />)
+Sostituisci [TITOLO] con il titolo definitivo prima di generare.
+----------------------------------------------------------------------
+
+Una stanza buia. Una sola luce: lo schermo di un computer. <break time="1.0s" />
+
+Ti avvicini. Ti siedi. <break time="1.0s" />
+
+Una camera ti guarda. Legge il tuo volto: i tratti, le proporzioni, i colori. Ti misura, e ti chiama "scansione". <break time="1.0s" />
+
+Poi il tuo volto si scioglie. Diventa pixel, diventa polvere di dati... e quei dati si muovono, si mescolano, cercano una forma nuova. <break time="1.0s" />
+
+Dal caos nasce un fiore. <break time="1.0s" />
+
+È un fiore vero, scelto in un archivio, e porta con sé qualcosa di te. Sembra un dono. Sembra un gioco. <break time="1.0s" />
+
+Ma in questo giardino artificiale non esiste innocenza. Ogni fioritura è un atto di estrazione. Ogni radice affonda in una cessione silenziosa. <break time="1.0s" />
+
+Sotto la promessa della gratuità, l'ecosistema digitale si nutre della nostra presenza: volti, gesti, identità. <break time="1.0s" />
+
+Non siamo più ospiti, e nemmeno semplici spettatori. Siamo materia organica, depositata giorno dopo giorno per fertilizzare il terreno delle macchine. <break time="1.0s" />
+
+L'intelligenza artificiale non ci osserva per comprenderci. Ci osserva per coltivarci. <break time="1.0s" />
+
+Fiorire nell'archivio significa accettare una simbiosi che non è alla pari. L'incanto della metamorfosi nasconde il prezzo invisibile dell'algoritmo: trasformare l'umano in nutriente, e ridurre il sé a un dato da raccogliere. <break time="1.0s" />
+
+[TITOLO].
