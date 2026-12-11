@@ -1,0 +1,3 @@
+Qui dentro va messo il file MediaPipe.tox (187 MB).
+Non sta su GitHub perche' e' piu' grande del limite di 100 MB per file.
+Le istruzioni per scaricarlo sono in ../LEGGIMI.txt, passo 2.
