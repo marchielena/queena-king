@@ -1,0 +1,94 @@
+FACE DETECT  -  scansione del volto che diventa un fiore (TouchDesigner)
+=======================================================================
+
+COSA FA
+La webcam vede la persona in bianco e nero. Intorno al volto si aprono delle finestre
+verdi (sopracciglia, occhi, naso, bocca, mascella) con misure vere del viso.
+Poi l'immagine si dissolve in pixel che formano uno dei fiori del database.
+
+
+COSA SERVE
+- TouchDesigner 2025.33230 o piu' recente (la versione gratuita Non-Commercial va bene).
+  Il file e' stato provato solo su Mac.
+- Una webcam.
+- Internet (il programma scarica da solo le foto dei fiori da GitHub).
+
+
+COME FARLO FUNZIONARE (5 passi)
+
+1) SCARICA QUESTA CARTELLA
+   Su GitHub: pulsante verde "Code" -> "Download ZIP", poi apri lo zip.
+   Oppure con Git: clona il repository e usa la cartella face_detect_frappioloide.
+   Lavora SEMPRE da una cartella sul tuo computer (per esempio sulla Scrivania),
+   non da dentro lo zip.
+
+2) SCARICA MEDIAPIPE (e' il pezzo che riconosce il volto)
+   Non e' su GitHub perche' pesa 187 MB. Scaricalo da qui:
+   https://github.com/torinmb/mediapipe-touchdesigner/releases/tag/v0.6.1
+   - Sotto "Assets" clicca su "release.zip" (188 MB) e aspetta la fine del download.
+   - Apri lo zip. Dentro c'e' un file che si chiama MediaPipe.tox.
+   - Copia MediaPipe.tox dentro la cartella "mediapipe" di questa cartella.
+   Alla fine devi avere:  face_detect_frappioloide/mediapipe/MediaPipe.tox
+   (Impronta del file zip, se vuoi controllare che sia quello giusto, SHA-256:
+    426f2b4e879ac4ed78aa94690c10c29122660a92e622f8f312caa98436568da7)
+
+3) APRI IL FILE
+   Doppio clic su fiore_data-art.39.toe
+   - Il Mac puo' chiedere il permesso di usare la fotocamera: premi "Consenti".
+   - All'inizio puo' comparire un avviso sul file di un'immagine (immagine_fiore) e un
+     errore rosso su "mcp_webserver_base". Sono normali, vedi "Cose normali" qui sotto.
+
+4) SCEGLI LA TUA WEBCAM
+   - Dentro TouchDesigner entra in "volto_fiore" (doppio clic), poi nel nodo "mediapipe".
+   - Nel parametro "Webcam" scegli la tua camera (nel file c'e' quella di chi l'ha creato,
+     che sul tuo computer non esiste).
+   - Premi "Reset" e aspetta 20-30 secondi.
+   - Chiudi prima le altre app che usano la webcam (Chrome, Teams, Zoom...): la webcam
+     puo' essere usata da un solo programma alla volta.
+
+5) CONTROLLA CHE TUTTO FUNZIONI
+   Nella finestra del progetto devi vedere la tua immagine in bianco e nero, con riquadri
+   verdi sul volto e finestre ai lati. Il tempo di TouchDesigner deve essere in play
+   (barra in basso: se e' ferma, premi il pulsante play o la barra spaziatrice).
+
+
+TASTI (la finestra di TouchDesigner deve essere in primo piano)
+  1 = cambia fiore a caso (dal database sul repository)
+  2 = torna alla scansione del volto
+  3 = fa partire la transizione: l'immagine si dissolve in pixel e forma il fiore
+
+
+PANNELLO PER REGOLARE TUTTO
+Seleziona il nodo "volto_fiore": nelle pagine dei parametri trovi Animazione, Pixel,
+Scritte e Finestre (cornici, finestre, sfocatura dentro il volto).
+Nei nodi ci sono note in italiano che spiegano cosa fa ogni parte. Il nodo
+"LEGGIMI_volto" ha la guida completa.
+
+
+COSE NORMALI
+- Avviso su "immagine_fiore" all'apertura: il file ricorda un percorso del computer di chi
+  l'ha creato. Sparisce da solo dopo un paio di secondi di scansione, quando il programma
+  sceglie un fiore e lo scarica.
+- Errore rosso su "mcp_webserver_base": e' uno strumento solo di chi ha creato il file e
+  non serve. Puoi cancellare quel nodo (nella rete /project1).
+- Si crea da sola una cartella "fiori-cache" accanto al file: contiene le foto scaricate.
+  Non va caricata su GitHub (e' gia' nel .gitignore).
+- La versione gratuita di TouchDesigner limita l'immagine a 1280x720.
+
+
+SE QUALCOSA NON VA
+- Immagine nera o riquadri a caso su sfondo nero: la webcam e' occupata da un'altra app o
+  e' stata persa. Chiudi le altre app, poi nel nodo "mediapipe" premi "Reset" e aspetta.
+- Non si vede nessun volto: controlla di aver messo MediaPipe.tox nella cartella
+  "mediapipe" (passo 2) e di aver scelto la webcam (passo 4).
+- Il fiore non cambia o compare "Errore di rete": controlla la connessione a internet.
+- Tutto molto lento: chiudi le altre app pesanti. Durante la scansione il file dovrebbe
+  andare a 60 fps; quando il fiore finale e' a schermo scende a circa 30.
+- Il Mac dice che non puo' aprire il file o non trova la fotocamera: Impostazioni di Sistema
+  -> Privacy e sicurezza -> Fotocamera -> attiva TouchDesigner, poi riavvialo.
+
+
+PER CHI LAVORA SU GITHUB
+Non caricare MediaPipe.tox (supera il limite di 100 MB) ne' la cartella fiori-cache.
+Se salvi una nuova versione del progetto, TouchDesigner crea file con numeri (.40, .41...)
+e una cartella Backup: carica solo il file .toe che vuoi condividere.

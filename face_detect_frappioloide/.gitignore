@@ -1,0 +1,5 @@
+# File che NON vanno su GitHub
+mediapipe/MediaPipe.tox
+fiori-cache/
+Backup/
+.DS_Store
